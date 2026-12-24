@@ -1520,7 +1520,7 @@ Eva cruza los brazos sobre el pecho, baja la cabeza y se tapa la cara. El Museo 
 
 #### Contexto histórico
 
-El Musée Rodin fecha el modelo en 1881. Este bronce es una fundición a la arena de Alexis Rudier, anterior a 1952, que el museo adquirió en 1968 y tiene en su exposición permanente. A tamaño natural, Eva se expuso en el Salón de 1899. El primer catálogo del museo, de 1919, ya incluía otro ejemplar, prestado por el Musée du Luxembourg. En el parque del museo hay además una segunda versión, Eva junto a la roca, fundida por Rudier en 1938.
+El Musée Rodin fecha el modelo en 1881. Este bronce es una fundición a la arena de Alexis Rudier, anterior a 1952, que el museo adquirió en 1968. A tamaño natural, Eva se expuso en el Salón de 1899. El primer catálogo del museo, de 1919, ya incluía otro ejemplar, prestado por el Musée du Luxembourg. En el parque del museo hay además una segunda versión, Eva junto a la roca, fundida por Rudier en 1938.
 
 #### Sobre el artista
 
