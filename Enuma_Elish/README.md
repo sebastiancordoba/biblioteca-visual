@@ -4,7 +4,7 @@ El Enuma Elish es el poema de la creación de Babilonia: Marduk vence a Tiamat, 
 
 ---
 
-## 🏛️ Galería de la Colección (9 obras)
+## 🏛️ Galería de la Colección (11 obras)
 
 | N° | Obra | Autoría / Procedencia | Ubicación | Wikipedia | Archivo |
 |---|---|---|---|---|---|
@@ -17,6 +17,8 @@ El Enuma Elish es el poema de la creación de Babilonia: Marduk vence a Tiamat, 
 | 7 | **La azada y el cálamo: Marduk y Nabu en una estela asiria** | Tell Abta, estela de Bel-harran-beli-usur (reinado de Tiglat-Pileser III, 744-727 a.C.) | Museos Arqueológicos de Estambul (Ist 1326) | [Wikipedia](https://es.wikipedia.org/wiki/Marduk) | [`07_Simbolos_de_Marduk_y_Nabu_Estela_de_Bel-harran-beli-usur_750aC.jpg`](./07_Simbolos_de_Marduk_y_Nabu_Estela_de_Bel-harran-beli-usur_750aC.jpg) |
 | 8 | **Asurbanipal reconstruye la casa de Marduk** | Babilonia, reinado de Asurbanipal (668-c. 631 a.C.) | British Museum, Londres (BM 90864; 1881,0324.367) | [Wikipedia](https://es.wikipedia.org/wiki/Asurbanipal) | [`08_Estela_de_Asurbanipal_Restaurador_del_Esagila_668aC.jpg`](./08_Estela_de_Asurbanipal_Restaurador_del_Esagila_668aC.jpg) |
 | 9 | **La imagen que se tomó por Marduk contra Tiamat** | Austen Henry Layard, a partir de un relieve de Nimrud (1853) | British Museum, Londres (BM 124571-124572) | [Wikipedia](https://es.wikipedia.org/wiki/Tiamat) | [`09_El_Monstruo_del_Caos_y_el_Dios_Layard_1853.png`](./09_El_Monstruo_del_Caos_y_el_Dios_Layard_1853.png) |
+| 10 | **El Caillou Michaux, un kudurru de Babilonia** | Anónimo, taller babilónico (c. 1100-1083 a.C.) | Biblioteca Nacional de Francia, París (Chabouillet.702) | [Wikipedia](https://fr.wikipedia.org/wiki/Caillou_Michaux) | [`10_El_Caillou_Michaux_un_kudurru_de_Babilonia.jpg`](./10_El_Caillou_Michaux_un_kudurru_de_Babilonia.jpg) |
+| 11 | **Sello con una oración a Marduk** | Anónimo, taller casita de Babilonia (c. 1400-1100 a.C.) | Biblioteca Nacional de Francia, París (Delaporte.297) | [Wikipedia](None) | [`11_Sello_con_una_oracion_a_Marduk.jpg`](./11_Sello_con_una_oracion_a_Marduk.jpg) |
 
 ---
 
@@ -243,5 +245,67 @@ Layard excavó Nimrud entre 1845 y 1851. En la segunda serie de The Monuments of
 #### Autoría y Procedencia
 
 Austen Henry Layard nació en París el 5 de marzo de 1817 y murió en Londres el 5 de julio de 1894. En 1839 dejó un despacho de abogados de Londres para viajar por Anatolia y Siria, y en 1842 el embajador Stratford Canning le encargó misiones diplomáticas oficiosas. Creyendo que Nimrud era Nínive, excavó allí de 1845 a 1851; en 1849 pasó a Kuyunjik, donde halló el palacio de Senaquerib y gran cantidad de tablillas. Su libro Discoveries in the Ruins of Nineveh and Babylon (1853) fue muy popular. Fue diputado (1852-1857 y 1860-1869), subsecretario de Asuntos Exteriores (1861-1866) y embajador en Estambul (1877-1880), y fue nombrado caballero en 1878.
+
+---
+
+### 10. El Caillou Michaux, un kudurru de Babilonia — Anónimo, taller babilónico (c. 1100-1083 a.C.)
+
+![El Caillou Michaux, un kudurru de Babilonia](./10_El_Caillou_Michaux_un_kudurru_de_Babilonia.jpg)
+*El Caillou Michaux, un kudurru de Babilonia — Anónimo, taller babilónico (c. 1100-1083 a.C.), Biblioteca Nacional de Francia, París*
+
+![El Caillou Michaux, un kudurru de Babilonia](./10b_El_Caillou_Michaux_un_kudurru_de_Babilonia.jpg)
+*Detalle: los altares con los emblemas de los dioses y los dragones con cuernos*
+
+![El Caillou Michaux, un kudurru de Babilonia](./10c_El_Caillou_Michaux_un_kudurru_de_Babilonia.jpg)
+*La otra cara: el escorpión, las aves y los demás emblemas sobre el texto*
+
+#### Ficha Técnica
+
+- Estela de piedra negra con relieves e inscripción
+- alto 45 cm, 54 cm con el zócalo
+- Biblioteca Nacional de Francia, París (Chabouillet.702)
+
+#### Lo que hace que destaque
+
+No es una escena del Enuma Elish: es un contrato puesto bajo la protección de los dioses, que aparecen por medio de sus símbolos. La parte de arriba está dividida en franjas, con altares que sostienen emblemas y animales fantásticos al lado. En la franja inferior hay dos dragones con cuernos, cada uno junto a un altar: uno lleva una cuña tumbada y el otro una punta de lanza. En los kudurrus la cuña es el signo de Nabu, y la punta de lanza, el de Marduk. Marduk es el protagonista del poema, donde los dioses le entregan la realeza sobre el mundo entero. La ficha reconoce además a Anu, Bel y Ea, que también pertenecen a la familia divina del relato, y a la diosa Zarpanit. Arriba se ven los tres astros que un estudioso de 1858 ya identificó como la luna, el sol y Venus. Una gran serpiente recorre la cima.
+
+#### Contexto Histórico y Arqueológico
+
+El texto acadio recoge la entrega de un terreno, con sus límites y su medida, de un padre a su hija por su matrimonio. El portal Orient cunéiforme da los nombres, Nirah-nasir y Dur-Sharrukinaia'itu, y explica que una serie de maldiciones caería sobre quien dañara la estela o discutiera la donación. Se fecha en el reinado de Marduk-nadin-ahhe. Estas piedras se depositaban en los templos y nacieron en Babilonia bajo la dinastía casita. El botánico André Michaux la trajo de la región de Bagdad, y se la vendió al Estado en octubre de 1800. Para la Biblioteca fue el primer documento en escritura cuneiforme que llegó a Europa. Todavía en 1858 el catálogo renunciaba a explicar qué decía, porque nadie lo había publicado con seguridad.
+
+#### Autoría y Procedencia
+
+No se conoce el nombre de quien la grabó. Aprovechó una piedra de forma ovoide y repartió los relieves en la parte alta y la escritura en las dos caras de abajo. En el siglo XIX se discutió si era un canto rodado por el río. El zócalo de piedra sobre el que descansa pesa 9,1 kg y no forma parte de la estela.
+
+---
+
+### 11. Sello con una oración a Marduk — Anónimo, taller casita de Babilonia (c. 1400-1100 a.C.)
+
+![Sello con una oración a Marduk](./11_Sello_con_una_oracion_a_Marduk.jpg)
+*Sello con una oración a Marduk — Anónimo, taller casita de Babilonia (c. 1400-1100 a.C.), Biblioteca Nacional de Francia, París (el sello y su impronta moderna)*
+
+![Sello con una oración a Marduk](./11b_Sello_con_una_oracion_a_Marduk.jpg)
+*Otro sello: Dedicatoria a Marduk, cilindro de ágata (c. 1400-1100 a.C.) (Delaporte.300), Biblioteca Nacional de Francia, París*
+
+![Sello con una oración a Marduk](./11c_Sello_con_una_oracion_a_Marduk.jpg)
+*Otra pieza: Orante ante los emblemas de Marduk y Nabu, cono de calcedonia (Delaporte.592), Biblioteca Nacional de Francia, París*
+
+#### Ficha Técnica
+
+- Sello cilíndrico de obsidiana
+- alto 4,3 cm, diámetro 1,5 cm
+- Biblioteca Nacional de Francia, París (Delaporte.297)
+
+#### Lo que hace que destaque
+
+Un hombre con barba y moño levanta la mano derecha en oración. Delante tiene una cruz, un chivo erguido y un perro sentado; detrás, un pez. Pero lo principal es el texto, seis columnas de escritura cuneiforme que llenan la mayor parte del cilindro. Quien habla dice que se ha esforzado por tener provecho, calma y éxito, y pide que sus ruegos a Marduk sean escuchados. No es una escena del Enuma Elish ni cita el poema: es devoción privada al dios que lo protagoniza. En el poema los dioses alaban a Marduk como señor «de la escucha y la misericordia», y eso mismo es lo que busca el dueño del sello. Otro cilindro de la Biblioteca lo llama príncipe magnífico, salvador y dador de vida. En un cono de calcedonia, un orante levanta las manos ante un altar con dos emblemas, una punta de lanza y una doble vara, que son los signos de Marduk y de Nabu.
+
+#### Contexto Histórico y Arqueológico
+
+La ficha data el sello entre 1400 y 1100 a.C., en época casita. Explica que Marduk ganaba entonces importancia en toda Babilonia. También cuenta que los sellos dejaron de llevar solo el nombre o el cargo del dueño y empezaron a llevar plegarias cortas que lo ponían bajo la protección de un dios. Se conocen otros ejemplos, como un sello de ágata de la Universidad de Yale con un breve himno a Marduk. El de París fue donado por el duque de Luynes en 1862. Louis Delaporte lo publicó en 1910 con el número 297. El cono de calcedonia se compró en 1898.
+
+#### Autoría y Procedencia
+
+No se conoce al grabador. Trabajó una piedra dura y negra, la obsidiana, perforada a lo largo para llevarla colgada o prendida. Encuadró la escena con dos bandas de estrellas y rombos. El dueño tampoco dejó su nombre: el texto solo desea salud al «portador de este sello». En el cilindro de ágata sí hay un nombre, el de un partidario que venera a Marduk.
 
 ---

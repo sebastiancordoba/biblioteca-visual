@@ -4,7 +4,7 @@ Relieves asirios, sellos cilíndricos, tablillas cuneiformes y objetos de culto 
 
 ---
 
-## 🏛️ Galería de la Colección (12 obras)
+## 🏛️ Galería de la Colección (14 obras)
 
 | N° | Obra | Autoría / Procedencia | Ubicación | Wikipedia | Archivo |
 |---|---|---|---|---|---|
@@ -20,6 +20,8 @@ Relieves asirios, sellos cilíndricos, tablillas cuneiformes y objetos de culto 
 | 10 | **El héroe abate al toro** | Mesopotamia acadia, reinado de Naram-Sin (c. 2255–2219 a.C.) | Museos Reales de Arte e Historia, Bruselas (O.01054) | [Wikipedia](https://es.wikipedia.org/wiki/Toro_celestial) | [`11_El_Toro_Celeste_Placa_Votiva_Bruselas_2250aC.jpg`](./11_El_Toro_Celeste_Placa_Votiva_Bruselas_2250aC.jpg) |
 | 11 | **La caza de leones de Asurbanipal** | Palacio Norte de Nínive (c. 645 a.C.) | British Museum, Londres (probablemente 124874) | [Wikipedia](https://es.wikipedia.org/wiki/Cacer%C3%ADa_de_leones_de_Asurbanipal) | [`10_La_Caza_de_Leones_de_Asurbanipal_Ninive_645aC.jpg`](./10_La_Caza_de_Leones_de_Asurbanipal_Ninive_645aC.jpg) |
 | 12 | **La nueva Tablilla V de la Epopeya de Gilgamesh** | Anónimo, escriba babilonio del periodo neobabilónico (c. 626-539 a.C.) | Museo de Sulaymaniyah, Sulaymaniyah, Kurdistán iraquí (T.1447) | [Wikipedia](https://es.wikipedia.org/wiki/Poema_de_Gilgamesh) | [`12_La_nueva_Tablilla_V_de_la_Epopeya_de_Gilgamesh.jpg`](./12_La_nueva_Tablilla_V_de_la_Epopeya_de_Gilgamesh.jpg) |
+| 13 | **La derrota de un gigante, ¿Humbaba?** | Anónimo, taller sirio (c. 2000-1500 a.C.) | Biblioteca Nacional de Francia, París (Seyrig.1980.292.130) | [Wikipedia](None) | [`13_La_derrota_de_un_gigante_Humbaba.jpg`](./13_La_derrota_de_un_gigante_Humbaba.jpg) |
+| 14 | **El héroe con el toro y el hombre-toro con el león** | Anónimo, taller mesopotámico (c. 2500-2250 a.C.) | Biblioteca Nacional de Francia, París (Delaporte.28) | [Wikipedia](None) | [`14_El_heroe_con_el_toro_y_el_hombre_toro_con_el_leon.jpg`](./14_El_heroe_con_el_toro_y_el_hombre_toro_con_el_leon.jpg) |
 
 ---
 
@@ -330,5 +332,55 @@ La tablilla la adquirió en 2011 el Museo de Sulaymaniyah, en territorio del Gob
 #### Autoría y Procedencia
 
 La copió un escriba anónimo con «una mano neobabilónica fina y delicada»; el eBL la registra como manuscrito ff, de tipo «biblioteca», procedente de Babilonia. Pertenece a la versión «canónica» del poema, del primer milenio a.C., atribuida a la esquiva figura de Sîn-lēqi-unninni, que se conoce por unos 75 manuscritos: los más antiguos son asirios del siglo VIII a.C. y los más recientes, babilonios del siglo II a.C.. Andrew George, coeditor de la tablilla, publicó en 2003 la edición crítica del poema, la primera en más de setenta años, y la edición digital del eBL de la Tablilla V (2022) ya incorpora este manuscrito.
+
+---
+
+### 13. La derrota de un gigante, ¿Humbaba? — Anónimo, taller sirio (c. 2000-1500 a.C.)
+
+![La derrota de un gigante, ¿Humbaba?](./13_La_derrota_de_un_gigante_Humbaba.jpg)
+*La derrota de un gigante, ¿Humbaba? — Anónimo, taller sirio (c. 2000-1500 a.C.), Biblioteca Nacional de Francia, París (impronta del sello, repetida)*
+
+#### Ficha Técnica
+
+- Sello cilíndrico de hematites
+- alto 1,9 cm (la ficha dice 19), diámetro 0,9 cm
+- Biblioteca Nacional de Francia, París (Seyrig.1980.292.130)
+
+#### Lo que hace que destaque
+
+Un dios con tiara de cuernos y falda a rayas sujeta con la mano a un gigante y lo golpea. El gigante tiene el pecho y los brazos cubiertos de pelo y lleva cola de toro. No está solo contra uno: lo atacan también una esfinge por detrás, un pequeño demonio con cabeza de león y un dios arquero, que ya le ha clavado dos flechas. Henri Seyrig, que describió el sello, no dijo que fuera Humbaba, sino un gigante «del género de Humbaba». La diferencia importa, porque en el sello mata un dios, y en la epopeya son Gilgamesh y Enkidu quienes vencen al guardián del bosque. La muerte de Humbaba es uno de los dos únicos episodios del poema reconocidos en imágenes antiguas, casi siempre en sellos. Abajo hay otro mundo: dos leones se disputan una gacela, y un toro levanta con los cuernos a un acróbata.
+
+#### Contexto Histórico y Arqueológico
+
+Seyrig compró el sello al comerciante Bostros, con la indicación de que venía de Latakia, en la costa siria. Pasó a la Biblioteca como legado, registrado en 1980. La Biblioteca nombra a Seyrig entre los coleccionistas que completaron sus series de piedras grabadas. La ficha no da fecha ni lugar de fabricación, solo dice que el dios viste a la siria.
+
+#### Autoría y Procedencia
+
+No se conoce al grabador. La hematites es una piedra oscura de mineral de hierro, y en menos de dos centímetros caben aquí dos franjas de figuras y una trenza decorativa. El sello se hacía rodar sobre arcilla blanda, y por eso en la impronta la escena aparece repetida.
+
+---
+
+### 14. El héroe con el toro y el hombre-toro con el león — Anónimo, taller mesopotámico (c. 2500-2250 a.C.)
+
+![El héroe con el toro y el hombre-toro con el león](./14_El_heroe_con_el_toro_y_el_hombre_toro_con_el_leon.jpg)
+*El héroe con el toro y el hombre-toro con el león — Anónimo, taller mesopotámico (c. 2500-2250 a.C.), Biblioteca Nacional de Francia, París (el sello y su impronta)*
+
+#### Ficha Técnica
+
+- Sello cilíndrico de serpentina
+- alto 2,8 cm, diámetro 1,8 cm
+- Biblioteca Nacional de Francia, París (Delaporte.28)
+
+#### Lo que hace que destaque
+
+Un héroe desnudo, con barba y mechones rizados, agarra a un toro levantado sobre las patas traseras. A su lado, un ser con cuerpo de toro y torso de hombre lucha con un león. Entre las figuras hay un escorpión, un águila con las alas abiertas y una serpiente. La ficha los llama Gilgamesh y Ea-bani, que es como se leía antes el nombre de Enkidu. Es una costumbre antigua: Louis Delaporte, que catalogó el sello en 1910, ya avisaba de que algunos no aceptaban esa hipótesis, y dijo que conservaba los nombres por comodidad. Richard S. Ellis escribió en 1995 que la identificación del héroe con Gilgamesh estaba abandonada, y que muchos estudiosos lo relacionan con el lahmu, «el peludo». El Metropolitan Museum lo dice igual: estos héroes desnudos de los sellos acadios no se pueden identificar con Gilgamesh. La escena, por tanto, no ilustra ningún pasaje de la epopeya; muestra el tipo de imagen con el que durante mucho tiempo se le puso cara.
+
+#### Contexto Histórico y Arqueológico
+
+La ficha fecha el sello en el tercer cuarto del III milenio a.C. y lo sitúa en el actual Irak. No se sabe cómo llegó a la Biblioteca. Ya estaba allí en 1858, porque Anatole Chabouillet lo describió en su catálogo con el número 903. Chabouillet veía en él a Hércules y al Minotauro, los nombres que tenía más a mano. La lectura con Gilgamesh vino después y es la que recogió Delaporte. El tipo del héroe con rizos a los lados de la cara fue sobre todo frecuente en época acadia.
+
+#### Autoría y Procedencia
+
+No se conoce al grabador. Junto a los animales hay un recuadro con una línea de escritura que da un nombre propio, transcrito como «ush-ziz-pa». La ficha no dice de quién era ese nombre. La talla es en hueco, así que las figuras solo salen en relieve al hacer rodar el cilindro sobre un material blando.
 
 ---

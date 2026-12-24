@@ -109,3 +109,7 @@ ENUMA_ELISH = [
  "bio": "Austen Henry Layard nació en París el 5 de marzo de 1817 y murió en Londres el 5 de julio de 1894. En 1839 dejó un despacho de abogados de Londres para viajar por Anatolia y Siria, y en 1842 el embajador Stratford Canning le encargó misiones diplomáticas oficiosas. Creyendo que Nimrud era Nínive, excavó allí de 1845 a 1851; en 1849 pasó a Kuyunjik, donde halló el palacio de Senaquerib y gran cantidad de tablillas. Su libro Discoveries in the Ruins of Nineveh and Babylon (1853) fue muy popular. Fue diputado (1852-1857 y 1860-1869), subsecretario de Asuntos Exteriores (1861-1866) y embajador en Estambul (1877-1880), y fue nombrado caballero en 1878."
 },
 ]
+
+# Altas con fuentes (alta_obras.py).
+from data_altas_enuma import ALTAS_ENUMA_ELISH
+ENUMA_ELISH = ENUMA_ELISH + ALTAS_ENUMA_ELISH

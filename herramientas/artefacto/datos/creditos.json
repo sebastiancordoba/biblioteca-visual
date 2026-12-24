@@ -135,6 +135,56 @@
   "licencia": "Dominio público",
   "licencia_url": null
  },
+ "Enuma_Elish/10_El_Caillou_Michaux_un_kudurru_de_Babilonia.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Caillou_Michaux_-_btv1b55009782n_(4_of_5).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Enuma_Elish/10b_El_Caillou_Michaux_un_kudurru_de_Babilonia.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Babilonia,_regno_di_marduk-nadin-ahe,_documento_di_propriet%C3%A0_kudurru_detto_sasso_michaux,_1100-1083_ac_ca.,_dalla_regione_di_bagdad_02_altari_e_bestie.jpg",
+  "atribucion": true,
+  "autor": "Francesco Bini",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:Sailko",
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Enuma_Elish/10c_El_Caillou_Michaux_un_kudurru_de_Babilonia.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Caillou_Michaux_-_btv1b55009782n_(2_of_5).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Enuma_Elish/11_Sello_con_una_oracion_a_Marduk.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Sceau_cylindre_kassite_priere_Marduk_Delaporte_297.png",
+  "atribucion": true,
+  "autor": "Zunkir",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:Zunkir",
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Enuma_Elish/11b_Sello_con_una_oracion_a_Marduk.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/25232",
+  "atribucion": true,
+  "autor": "© Base Daguerre ; © BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Enuma_Elish/11c_Sello_con_una_oracion_a_Marduk.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/25550",
+  "atribucion": true,
+  "autor": "© Base Daguerre ; © BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
  "Gilgamesh/01_Tablilla_XI_del_Diluvio_Biblioteca_de_Asurbanipal_650aC.jpg": {
   "archivo": "https://commons.wikimedia.org/wiki/File%3ATablet_XI_or_the_Flood_Tablet_of_the_Epic_of_Gilgamesh%2C_currently_housed_in_the_British_Museum_in_London.jpg",
   "atribucion": true,
@@ -255,6 +305,24 @@
   "licencia": "CC BY-SA 4.0",
   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
  },
+ "Gilgamesh/13_La_derrota_de_un_gigante_Humbaba.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/19953",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Gilgamesh/14_El_heroe_con_el_toro_y_el_hombre_toro_con_el_leon.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/24012",
+  "atribucion": true,
+  "autor": "© Christelle Faure",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
  "Génesis/01_La_Creacion_de_Adan_Wikipedia_Cropped.jpg": {
   "archivo": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg",
   "atribucion": false,
@@ -334,6 +402,223 @@
   "autor_url": null,
   "licencia": "Dominio público",
   "licencia_url": null
+ },
+ "Génesis/100_La_Creacion_Adan_y_Eva_Cain_y_Abel_Biblia_de_Roda.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Biblia_Sancti_Petri_Rodensis-V1-f6r.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/101_La_vida_de_la_humanidad.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Gustave_Moreau_002.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/101b_La_vida_de_la_humanidad.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Gustave_Moreau_002a.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/102_Eva.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Gustave_Moreau_Eve,_1881.jpg",
+  "atribucion": true,
+  "autor": "陳寅恪",
+  "autor_url": "https://commons.wikimedia.org/w/index.php?title=User:%E9%99%B3%E5%AF%85%E6%81%AA&action=edit&redlink=1",
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Génesis/103_Eva_despues_del_pecado.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Paris_-_Mus%C3%A9e_d%27Orsay_8540.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/103b_Eva_despues_del_pecado.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Paris_-_Mus%C3%A9e_d%27Orsay_8539.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/103c_Eva_despues_del_pecado.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Paris_-_Mus%C3%A9e_d%27Orsay_8537.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/104_La_muerte_de_Abel.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Paris_-_Mus%C3%A9e_d%27Orsay_8549.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/104b_La_muerte_de_Abel.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:La_Mort_d%27Abel_by_Vincent_Feug%C3%A8re_des_Forts_01.jpg",
+  "atribucion": true,
+  "autor": "Chatsam",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:Chatsam",
+  "licencia": "CC BY-SA 3.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "Génesis/104c_La_muerte_de_Abel.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:D%C3%A9tail_d%27Abel_mort,_Emile_Feug%C3%A8re_des_Forts,_1865_(16846404149).jpg",
+  "atribucion": true,
+  "autor": "Gautier Poupeau from Paris, France",
+  "autor_url": "https://www.flickr.com/people/24266175@N00",
+  "licencia": "CC BY 2.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "Génesis/105_El_paraiso_perdido.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Expulsion_of_Adam_and_Eve_(Alexandre_Cabanel).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/106_La_expulsion_del_Paraiso.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Franz_von_stuck,_la_cacciata_dal_paradiso,_1890_ca.JPG",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/107_Abel.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Abel-Camille_Felix_Bellanger-IMG_8279.JPG",
+  "atribucion": true,
+  "autor": "Camille-Félix Bellanger",
+  "autor_url": "https://www.wikidata.org/wiki/Q2934822",
+  "licencia": "CC BY-SA 2.0 fr",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+ },
+ "Génesis/108_Cain_despues_de_matar_a_su_hermano_Abel.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Ca%C3%AFn_venant_de_tuer_son_fr%C3%A8re_Abel_by_Henri_Vidal,_Tuileries_Garden,_18_July_2017.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/108b_Cain_despues_de_matar_a_su_hermano_Abel.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Paris_-_Jardin_des_Tuileries_-_Henri_Vidal_-_Ca%C3%AFn_venant_de_tuer_son_fr%C3%A8re_Abel_-_PA00085992_-_001.jpg",
+  "atribucion": true,
+  "autor": "Thesupermat",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:Thesupermat",
+  "licencia": "CC BY-SA 3.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "Génesis/109_Agar_e_Ismael.jpg": {
+  "archivo": "https://pop.culture.gouv.fr/notice/joconde/02650002231",
+  "atribucion": true,
+  "autor": "© Dominique Couineau",
+  "autor_url": null,
+  "institucion": "Musée des Beaux-Arts de Tours",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Génesis/110_Agar_e_Ismael.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Agar_et_Isma%C3%ABl,_Fran%C3%A7ois_Sicard.jpg",
+  "atribucion": true,
+  "autor": "Mathilde Hospital",
+  "autor_url": null,
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Génesis/110b_Agar_e_Ismael.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Sicard_-Agar.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/111_Jose_en_Egipto.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Just_Becquet_-_Joseph_en_Egypte.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/112_Adan_y_Eva.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:EMILE_BERNARD_ADAM_ET_EVE_1888_Mus%C3%A9e_d%27Orsay.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/113_Eva_antes_del_pecado.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Paris_-_Mus%C3%A9e_d%27Orsay_8495.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/113b_Eva_antes_del_pecado.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Eve_avant_le_p%C3%A9ch%C3%A9_-_E._Delaplanche_-_full.jpg",
+  "atribucion": true,
+  "autor": "Sukkoria",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:Sukkoria",
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Génesis/114_Eva.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Dagonet_Eve_Paradis_perdu_80817.jpg",
+  "atribucion": true,
+  "autor": "G.Garitan",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:G%C3%A9rald_Garitan",
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Génesis/114b_Eva.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Dagonet_eve_08346.jpg",
+  "atribucion": true,
+  "autor": "Gérald Garitan",
+  "autor_url": null,
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Génesis/115_Adan_y_Eva_dormidos.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Adan_y_Eva.jpg",
+  "atribucion": true,
+  "autor": "Omar David Sandoval Sida",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:Omar_sansi",
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Génesis/115b_Adan_y_Eva_dormidos.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Adan_y_Eva_2.jpg",
+  "atribucion": true,
+  "autor": "Omar David Sandoval Sida",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:Omar_sansi",
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Génesis/116_La_mano_de_Dios_o_La_creacion.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Paris_1er_-_Mus%C3%A9e_du_Louvre_-_Exposition_Michel-Ange_Rodin_-_Corps_vivants_-_La_Main_de_Dieu_(Auguste_Rodin)_01.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
  },
  "Génesis/11_Tras_el_Diluvio_George_Frederic_Watts_1891.jpg": {
   "archivo": "https://commons.wikimedia.org/wiki/File:Watts_%E2%80%93_After_the_Deluge.jpg",
@@ -871,6 +1156,411 @@
   "licencia": "CC BY 2.0",
   "licencia_url": "https://creativecommons.org/licenses/by/2.0"
  },
+ "Génesis/68_Los_primeros_funerales.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Les_Premi%C3%A8res_fun%C3%A9railles,_PPS7(2).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/68b_Los_primeros_funerales.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Les_Premi%C3%A8res_fun%C3%A9railles,_PPS7(3).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/68c_Los_primeros_funerales.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Les_Premi%C3%A8res_fun%C3%A9railles,_PPS7(1).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/69_Cain_y_Abel.jpg": {
+  "archivo": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/cain-et-abel-0",
+  "atribucion": true,
+  "autor": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+  "autor_url": null,
+  "institucion": "Petit Palais, París",
+  "licencia": "CC0 1.0",
+  "licencia_url": null
+ },
+ "Génesis/69b_Cain_y_Abel.jpg": {
+  "archivo": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/cain-et-abel-0",
+  "atribucion": true,
+  "autor": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+  "autor_url": null,
+  "institucion": "Petit Palais, París",
+  "licencia": "CC0 1.0",
+  "licencia_url": null
+ },
+ "Génesis/69c_Cain_y_Abel.jpg": {
+  "archivo": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/cain-et-abel-0",
+  "atribucion": true,
+  "autor": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+  "autor_url": null,
+  "institucion": "Petit Palais, París",
+  "licencia": "CC0 1.0",
+  "licencia_url": null
+ },
+ "Génesis/70_Eva_naciente.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Eve_naissante,_PPS946.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/71_Eva.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Eve,_SDUT1925(2).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/71b_Eva.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Eve,_SDUT1925(1).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/71c_Eva.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Eve,_SDUT1925(3).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/72_Eva_despues_de_la_falta.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Eve_tent%C3%A9e_ou_Eve_apr%C3%A8s_la_faute,_PPS1563(4).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/72b_Eva_despues_de_la_falta.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Eve_tent%C3%A9e_ou_Eve_apr%C3%A8s_la_faute,_PPS1563(5).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/72c_Eva_despues_de_la_falta.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Eve_tent%C3%A9e_ou_Eve_apr%C3%A8s_la_faute,_PPS1563(2).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/73_Adan_y_Eva_en_el_Paraiso.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Jean-Joseph_Dumons_-_Adam_et_Eve_au_Paradis_-_PPP2513_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/74_La_Creacion_del_mundo.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:La_Cr%C3%A9ation_du_Monde,_PPP4936.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/74b_La_Creacion_del_mundo.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:La_Cr%C3%A9ation_du_Monde,_PPP4936(2).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/75_La_hospitalidad_y_el_sacrificio_de_Abraham.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:%C3%89cole_de_(%C3%89cole_grecque)_Gr%C3%A8ce_-_L%27hospitalit%C3%A9_et_le_sacrifice_d%27Abraham_-_PPP4886_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/76_Eva_descubre_el_cuerpo_de_Abel.jpg": {
+  "archivo": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/eve-decouvrant-le-corps-d-abel",
+  "atribucion": true,
+  "autor": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+  "autor_url": null,
+  "institucion": "Petit Palais, París",
+  "licencia": "CC0 1.0",
+  "licencia_url": null
+ },
+ "Génesis/77_El_sacrificio_de_Abraham.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Le_Sacrifice_d%27Abraham_(Bartsch_35),_GDUT7687.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/78_Adan_y_Eva.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Adam_et_Eve_(Bartsch_28),_GDUT7683.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/79_Historia_de_la_Creacion_y_de_la_Caida.jpg": {
+  "archivo": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/l-histoire-de-la-creation-et-de-la-chute-6-planches-3-la-chute-de-l-homme-0",
+  "atribucion": true,
+  "autor": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+  "autor_url": null,
+  "institucion": "Petit Palais, París",
+  "licencia": "CC0 1.0",
+  "licencia_url": null
+ },
+ "Génesis/79b_Historia_de_la_Creacion_y_de_la_Caida.jpg": {
+  "archivo": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/l-histoire-de-la-creation-et-de-la-chute-6-planches-5-cain-tuant-abel-bartsch-5",
+  "atribucion": true,
+  "autor": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+  "autor_url": null,
+  "institucion": "Petit Palais, París",
+  "licencia": "CC0 1.0",
+  "licencia_url": null
+ },
+ "Génesis/79c_Historia_de_la_Creacion_y_de_la_Caida.jpg": {
+  "archivo": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/l-histoire-de-la-creation-et-de-la-chute-6-planches-6-adam-et-eve-pleurant-la",
+  "atribucion": true,
+  "autor": "CC0 Paris Musées / Petit Palais, musée des Beaux-Arts de la Ville de Paris",
+  "autor_url": null,
+  "institucion": "Petit Palais, París",
+  "licencia": "CC0 1.0",
+  "licencia_url": null
+ },
+ "Génesis/80_Adan_y_Eva_expulsados_del_Paraiso.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Adam_et_Eve_chass%C3%A9s_du_paradis,_PPO2046(1).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/80b_Adan_y_Eva_expulsados_del_Paraiso.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Adam_et_Eve_chass%C3%A9s_du_paradis,_PPO2046(2).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/81_El_Diluvio.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Le_D%C3%A9luge._(Dutuit_2),_GDUT8746.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/82_La_entrada_en_el_arca_de_Noe.jpg": {
+  "archivo": "https://www.metmuseum.org/art/collection/search/777921",
+  "atribucion": true,
+  "autor": "The Metropolitan Museum of Art, Nueva York (Open Access)",
+  "autor_url": null,
+  "institucion": "The Metropolitan Museum of Art",
+  "licencia": "CC0",
+  "licencia_url": null
+ },
+ "Génesis/83_Dios_se_aparece_a_Noe.jpg": {
+  "archivo": "https://www.metmuseum.org/art/collection/search/342524",
+  "atribucion": true,
+  "autor": "The Metropolitan Museum of Art, Nueva York (Open Access)",
+  "autor_url": null,
+  "institucion": "The Metropolitan Museum of Art",
+  "licencia": "CC0",
+  "licencia_url": null
+ },
+ "Génesis/84_Adan_y_Eva.jpg": {
+  "archivo": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/adam-et-eve-d-apres-raphael-bartsch-1-bartsch-illustre-tome-26-volume-14-1ere",
+  "atribucion": true,
+  "autor": "CC0 Paris Musées / Petit Palais, Musée des Beaux-Arts de la Ville de Paris",
+  "autor_url": null,
+  "institucion": "Petit Palais, Paris Musées",
+  "licencia": "CC0",
+  "licencia_url": null
+ },
+ "Génesis/85_Cain_mata_a_Abel.jpg": {
+  "archivo": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/cain-tuant-abel-bartsch-1",
+  "atribucion": true,
+  "autor": "CC0 Paris Musées / Petit Palais, Musée des Beaux-Arts de la Ville de Paris",
+  "autor_url": null,
+  "institucion": "Petit Palais, Paris Musées",
+  "licencia": "CC0",
+  "licencia_url": null
+ },
+ "Génesis/86_Abraham_despide_a_Agar_e_Ismael.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Abraham_renvoyant_Agar_et_Isma%C3%ABl_(Lugt_32),_DDUT993.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/87_Jose_y_la_mujer_de_Putifar.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Joseph_et_la_femme_de_Putiphar,_ODUT1111.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/87b_Jose_y_la_mujer_de_Putifar.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Joseph_et_la_femme_de_Putiphar,_ODUT1111(2).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/88_Abraham_recibe_a_los_tres_angeles.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Abraham_recevant_les_trois_anges_(Bartsch_29_Dutuit_36_Hollstein_29),_GDUT7684.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/89_Abraham_e_Isaac.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Abraham_et_Isaac_(Bartsch_34),_GDUT7686.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Génesis/90_Adan_y_Eva_o_Atenea_y_Poseidon.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/845",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Génesis/91_Historia_de_Noe.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/3351",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Génesis/91b_Historia_de_Noe.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/3351",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Génesis/92_Vaso_de_coco_con_la_historia_de_Jacob.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/7730",
+  "atribucion": true,
+  "autor": "© Avisseau-Broustet, Mathilde",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Génesis/92b_Vaso_de_coco_con_la_historia_de_Jacob.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/7730",
+  "atribucion": true,
+  "autor": "© Avisseau-Broustet, Mathilde",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Génesis/93_El_sacrificio_de_Isaac_en_un_sello_sasanida.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/24323",
+  "atribucion": true,
+  "autor": "© Base Daguerre ; © BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Génesis/93b_El_sacrificio_de_Isaac_en_un_sello_sasanida.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/24323",
+  "atribucion": true,
+  "autor": "© Base Daguerre ; © BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Génesis/94_La_Ley_y_la_Gracia_Adan_y_Eva_bajo_el_arbol_seco.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/1078",
+  "atribucion": true,
+  "autor": "© Base Daguerre ; © BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Génesis/95_El_Diluvio_Pentateuco_de_Ashburnham.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Meister_des_Ashburneham-Pentateuch_003.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/96_Historia_de_Adan_y_Eva_Biblia_de_Vivien.jpg": {
+  "archivo": "https://essentiels.bnf.fr/fr/livre-feuilleter/d4a6fe65-e312-4fa7-bb76-637840c30aba-bible-vivien",
+  "atribucion": true,
+  "autor": "BnF",
+  "autor_url": null,
+  "institucion": "Bibliothèque nationale de France",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Génesis/97_La_paloma_vuelve_al_arca_Salterio_de_san_Luis.jpg": {
+  "archivo": "https://www.bnf.fr/fr/mediatheque/le-bestiaire",
+  "atribucion": true,
+  "autor": "BnF",
+  "autor_url": null,
+  "institucion": "Bibliothèque nationale de France",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Génesis/98_La_separacion_de_la_luz_y_las_tinieblas_Biblia_moralizada_de.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Bible_moralis%C3%A9e_de_Naples_-_BNF_Fr9561_f2v.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Génesis/99_El_sueno_de_Jacob_y_la_lucha_con_el_angel_Homilias_de_Gregor.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Homilies_of_Gregory_the_Theologian_gr._510,_f_362.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
  "Ilíada/01_Aquiles_y_Ayax_Jugando_a_los_Dados_Exekias_540aC.jpg": {
   "archivo": "https://commons.wikimedia.org/wiki/File%3AAchilles_and_Ajax_playing_dice%2C_Attic_black-figured_amphora%2C_signed_by_Exekias_as_both_painter_and_potter%2C_540-530_BC%2C_inv._16757_-_Museo_Gregoriano_Etrusco_-_Vatican_Museums_-_DSC01049.jpg",
   "atribucion": false,
@@ -1201,6 +1891,560 @@
  },
  "Ilíada/33c_Helena_en_las_murallas_de_Troya.jpg": {
   "archivo": "https://commons.wikimedia.org/wiki/File:Moreau_-_H%C3%A9l%C3%A8ne_sur_les_remparts_de_Troie,_Cat._135.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/34_Priamo_pide_a_Aquiles_el_cuerpo_de_Hector.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Th%C3%A9obald_Chartran_-_Priam_demandant_%C3%A0_Achille_le_corps_d%27Hector_-_PPP4985_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/35_Esciphos_con_Priamo_ante_Aquiles.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Skyphos_%C3%A0_reliefs_(CVA_282),_ADUT289.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/35b_Esciphos_con_Priamo_ante_Aquiles.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Skyphos_%C3%A0_reliefs_(CVA_282),_ADUT289(5).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/35c_Esciphos_con_Priamo_ante_Aquiles.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Skyphos_%C3%A0_reliefs_(CVA_282),_ADUT289(6).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/36_El_dolor_de_Andromaca.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Grief_of_Andromache.JPG",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/37_Aquiles_consolado_por_Tetis.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Achille_consol%C3%A9_par_Th%C3%A9tis,_PPO3533(2).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/37b_Aquiles_consolado_por_Tetis.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Achille_consol%C3%A9_par_Th%C3%A9tis,_PPO3533(1).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/38_Aquiles_armado_por_Tetis.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Achille_arm%C3%A9_par_Th%C3%A9tis,_PPO03749(1).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/38b_Aquiles_armado_por_Tetis.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Achille_arm%C3%A9_par_Th%C3%A9tis,_PPO03749(2).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/39_Ulises_devuelve_a_Criseida_a_su_padre.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Ulysse_ram%C3%A8ne_Chrys%C3%A9%C3%AFs_%C3%A0_son_p%C3%A8re,_PPO3534.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/40_El_juicio_de_Paris.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Johann_Rottenhammer_-_Le_Jugement_de_P%C3%A2ris_-_PDUT964_-_Mus%C3%A9e_des_Beaux-Arts_de_la_ville_de_Paris.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/41_Plato_con_el_juicio_de_Paris.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Plat_Le_jugement_de_P%C3%A2ris,_ODUT1091(3).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/41b_Plato_con_el_juicio_de_Paris.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Plat_Le_jugement_de_P%C3%A2ris,_ODUT1091(4).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/41c_Plato_con_el_juicio_de_Paris.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Plat_Le_jugement_de_P%C3%A2ris,_ODUT1091.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/42_El_juicio_de_Paris_segun_Rafael.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Le_Jugement_de_P%C3%A2ris_d%27apr%C3%A8s_Rapha%C3%ABl_(Bartsch_245),_GDUT6129.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/43_Aquiles_y_Priamo_segun_Rubens.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Achille_et_Priam_d%27apr%C3%A8s_Rubens_(Dutuit_23_p._161),_GDUT8288.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/44_Tetis_lleva_las_armas_de_Aquiles_segun_Gerard.jpg": {
+  "archivo": "https://www.parismuseescollections.paris.fr/fr/petit-palais/oeuvres/thetis-portant-les-armes-d-achille-d-apres-gerard-2eme-etat-avant-toute-lettre",
+  "atribucion": true,
+  "autor": "CC0 Paris Musées / Petit Palais, Musée des Beaux-Arts de la Ville de Paris",
+  "autor_url": null,
+  "institucion": "Petit Palais, Paris Musées",
+  "licencia": "CC0",
+  "licencia_url": null
+ },
+ "Ilíada/45_La_destruccion_de_Troya_la_Grande.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:La_Destruction_de_Troye_la_Grant,_translat%C3%A9e_de_latin_en_fran%C3%A7ois_et_mise_par_personnages._Cy_sensuit_lystoire_de_la_des,_LDUT397(1).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/45b_La_destruccion_de_Troya_la_Grande.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:La_Destruction_de_Troye_la_Grant,_translat%C3%A9e_de_latin_en_fran%C3%A7ois_et_mise_par_personnages._Cy_sensuit_lystoire_de_la_des,_LDUT397(2).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/46_Jarras_de_Berthouville_con_la_guerra_de_Troya.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Oenocho%C3%A9_%C3%A0_embouchure_trilob%C3%A9e_du_tr%C3%A9sor_de_Berthouville._Sc%C3%A8nes_de_la_guerre_de_Troie_-_Vase_-_btv1b10108253v_(05_of_16).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/46b_Jarras_de_Berthouville_con_la_guerra_de_Troya.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Oenocho%C3%A9_%C3%A0_embouchure_trilob%C3%A9e_du_tr%C3%A9sor_de_Berthouville._Sc%C3%A8nes_de_la_guerre_de_Troie_-_Vase_-_btv1b10108252d_(04_of_16).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/46c_Jarras_de_Berthouville_con_la_guerra_de_Troya.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Silver_jug_Achilles_Hektor_Berthouville_CdM_Paris_Inv56.4.jpg",
+  "atribucion": true,
+  "autor": "Marie-Lan Nguyen (2010)",
+  "autor_url": null,
+  "licencia": "CC BY 2.5",
+  "licencia_url": "https://creativecommons.org/licenses/by/2.5"
+ },
+ "Ilíada/47_El_Escudo_de_Escipion_Aquiles_y_Briseida.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Plat_d%27Achille._BnF.jpg",
+  "atribucion": true,
+  "autor": "Unknown artist Unknown artist",
+  "autor_url": null,
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Ilíada/47b_El_Escudo_de_Escipion_Aquiles_y_Briseida.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Bouclier_de_Scipion_Cdm_Paris_344.jpg",
+  "atribucion": true,
+  "autor": "Unknown artist Unknown artist",
+  "autor_url": null,
+  "licencia": "CC BY 2.5",
+  "licencia_url": "https://creativecommons.org/licenses/by/2.5"
+ },
+ "Ilíada/47c_El_Escudo_de_Escipion_Aquiles_y_Briseida.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/1295",
+  "atribucion": true,
+  "autor": "© Cracchiola, Tahnee (Getty) ; © BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/48_Tabla_iliaca_de_Verona_I.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Tabula_Veronensis_I_Mus%C3%A9e_BnF_inv57-61A.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/48b_Tabla_iliaca_de_Verona_I.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/23516",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/48c_Tabla_iliaca_de_Verona_I.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Jahn(1873)-Griechische_Bilderchroniken-pl_III-Verona_tabula_Iliaca.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/49_Tabla_iliaca_de_Verona_II.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/20657",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/49b_Tabla_iliaca_de_Verona_II.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/20657",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/50_Tabla_iliaca_con_el_rescate_de_Hector.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/23512",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/50b_Tabla_iliaca_con_el_rescate_de_Hector.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/23512",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/51_Tabla_iliaca_con_la_forja_de_las_armas_de_Aquiles.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/23514",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/51b_Tabla_iliaca_con_la_forja_de_las_armas_de_Aquiles.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/23514",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/52_Tabla_iliaca_con_los_funerales_de_Patroclo.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/23515",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/52b_Tabla_iliaca_con_los_funerales_de_Patroclo.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/23515",
+  "atribucion": true,
+  "autor": "© BnF",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/53_Aquiles_tocando_la_lira.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Intaille_d%27Achille_cithar%C3%A8de.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/53b_Aquiles_tocando_la_lira.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/22918",
+  "atribucion": true,
+  "autor": "© Serge Oboukhoff ; © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/53c_Aquiles_tocando_la_lira.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/22918",
+  "atribucion": true,
+  "autor": "© Serge Oboukhoff ; © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/54_Aquiles_y_Patroclo_parten_a_la_guerra.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Eretria_Painter_-_ARV_1251_41_-_Achilleus_and_Patroklos_leaving_home_-_Paris_BnF_CabMed_851_-_01.jpg",
+  "atribucion": true,
+  "autor": "ArchaiOptix",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:ArchaiOptix",
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Ilíada/54b_Aquiles_y_Patroclo_parten_a_la_guerra.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Achilles_departure_Eretria_Painter_CdM_Paris_851.jpg",
+  "atribucion": true,
+  "autor": "© Marie-Lan Nguyen / Wikimedia Commons",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:Jastrow",
+  "licencia": "CC BY 2.5",
+  "licencia_url": "https://creativecommons.org/licenses/by/2.5"
+ },
+ "Ilíada/54c_Aquiles_y_Patroclo_parten_a_la_guerra.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/3949",
+  "atribucion": true,
+  "autor": "© Serge Oboukhoff ; © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/55_Embajada_de_Ulises_ante_Aquiles.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/3420",
+  "atribucion": true,
+  "autor": "© Serge Oboukhoff ; © BnF-CNRS-MSH Mondes",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/55b_Embajada_de_Ulises_ante_Aquiles.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/3420",
+  "atribucion": true,
+  "autor": "© Serge Oboukhoff ; © BnF-CNRS-MSH Mondes",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/56_Combate_de_Aquiles_y_Hector.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/4643",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/56b_Combate_de_Aquiles_y_Hector.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/4643",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/57_La_embajada_a_Aquiles_en_una_lampara_romana.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/25024",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-MSH Mondes",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/58_Aquiles_arrastra_el_cuerpo_de_Hector.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/21109",
+  "atribucion": true,
+  "autor": "BnF, Médailles et Antiques (la ficha no nombra al fotógrafo)",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/58b_Aquiles_arrastra_el_cuerpo_de_Hector.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/21894",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/59_Hefesto_con_las_armas_de_Aquiles.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/7314",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/59b_Hefesto_con_las_armas_de_Aquiles.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/7314",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/60_El_dolor_de_Aquiles.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/21013",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/60b_El_dolor_de_Aquiles.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/21013",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/61_Priamo_Aquiles_y_Hermes.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/21136",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/61b_Priamo_Aquiles_y_Hermes.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/21136",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/62_Dolon_con_la_piel_de_lobo.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/21641",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/62b_Dolon_con_la_piel_de_lobo.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/21208",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/62c_Dolon_con_la_piel_de_lobo.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/21212",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/63_Tetis_arma_a_Aquiles_en_un_espejo_etrusco.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/3027",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/63b_Tetis_arma_a_Aquiles_en_un_espejo_etrusco.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/3025",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/63c_Tetis_arma_a_Aquiles_en_un_espejo_etrusco.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/2983",
+  "atribucion": true,
+  "autor": "Serge Oboukhoff © BnF-CNRS-Maison Archéologie & Ethnologie, René-Ginouvès",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/64_Apolo_rechaza_a_Diomedes.jpg": {
+  "archivo": "https://medaillesetantiques.bnf.fr/ws/catalogue/app/collection/record/25829",
+  "atribucion": true,
+  "autor": "© Mathilde Anrep",
+  "autor_url": null,
+  "institucion": "BnF, Médailles et Antiques",
+  "licencia": null,
+  "licencia_url": null
+ },
+ "Ilíada/65_La_partida_de_Briseida_copia_de_un_fresco_de_Pompeya.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7oise_Foliot_-_Gustave_Moreau_-_Le_d%C3%A9part_de_Bris%C3%A9is.jpg",
+  "atribucion": true,
+  "autor": "Gustave Moreau",
+  "autor_url": "https://en.wikipedia.org/wiki/en:Gustave_Moreau",
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Ilíada/66_Sarpedon.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Sarp%C3%A9don_(Henri_L%C3%A9vy)_(Mus%C3%A9e_d%27Orsay)-WUS-07533.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Ilíada/67_Helena_segun_Gustave_Moreau.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Paul_Grandhomme_-_H%C3%A9l%C3%A8ne,_1893,_OAO_192.jpg",
   "atribucion": false,
   "autor": null,
   "autor_url": null,
@@ -2358,5 +3602,77 @@
   "autor_url": "https://commons.wikimedia.org/wiki/User:Pymouss",
   "licencia": "CC BY-SA 4.0",
   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Éxodo/14_La_zarza_ardiente.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Le_Buisson_ardent,_PPO3530(1).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Éxodo/14b_La_zarza_ardiente.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Le_Buisson_ardent,_PPO3530(2).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Éxodo/15_La_recogida_del_mana.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:La_r%C3%A9colte_de_la_Manne,_PPO2443(1).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Éxodo/15b_La_recogida_del_mana.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:La_r%C3%A9colte_de_la_Manne,_PPO2443(2).jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "CC0",
+  "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "Éxodo/16_El_paso_del_mar_Rojo_Salterio_de_Paris.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Byzantinischer_Maler_um_920_002.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Éxodo/17_La_salida_de_Egipto_Hagada_de_Hileq_y_Bileq.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:The-Exodus-from-Egypt-Hileq-and-Bileq-Haggadah-artist-and-scribe-Abraham-ben-R-Moses.png",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Éxodo/18_Jacob_y_los_suyos_llegan_a_Egipto_Hagada_de_Creta.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Creta,_testo_liturgico_ebraico_del_haggadah_di_pasqua,_1583,_(bnf)_01.jpg",
+  "atribucion": true,
+  "autor": "Francesco Bini",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:Sailko",
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Éxodo/19_Moises_y_Aaron_ante_el_faraon_Biblia_siriaca_de_Paris.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Paris,_Biblioth%C3%A8que_Nationale,_Syriaque_341,_fol._8r._Moses_before_Pharaoh.jpg",
+  "atribucion": true,
+  "autor": "Gennadii Saus i Segura",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:Gennadii_Saus_i_Segura",
+  "licencia": "CC BY 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "Éxodo/20_Moises_salvado_de_las_aguas.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Moise_sauve_des_eaux-Maurice_Denis-IMG_8181.JPG",
+  "atribucion": true,
+  "autor": "Maurice Denis",
+  "autor_url": "https://en.wikipedia.org/wiki/en:Maurice_Denis",
+  "licencia": "CC BY-SA 2.0 fr",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
  }
 }

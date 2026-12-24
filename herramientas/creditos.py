@@ -53,7 +53,7 @@ def main():
         args = ["curl", "-s", "--get", "https://commons.wikimedia.org/w/api.php",
                 "-A", "BibliotecaVisual/1.0 (https://github.com/sebastiancordoba/biblioteca-visual)"]
         for k, v in dict(action="query", format="json", prop="imageinfo", iiprop="extmetadata",
-                         iiextmetadatafilter="Artist|Attribution|LicenseShortName|LicenseUrl|AttributionRequired|UsageTerms",
+                         iiextmetadatafilter="Artist|Credit|Attribution|LicenseShortName|LicenseUrl|AttributionRequired|UsageTerms",
                          titles="|".join(ts[i:i + 50])).items():
             args += ["--data-urlencode", f"{k}={v}"]
         d = json.loads(subprocess.run(args, capture_output=True, text=True).stdout)
@@ -68,7 +68,7 @@ def main():
                 # «Attribution» es el texto con el que el autor pide que se le cite; si no
                 # lo hay, el campo Artist.
                 "autor": None if dp else ((texto(em.get("Attribution")) or texto(em.get("Artist")))[:90]
-                                          or credito_fijo(t)),
+                                          or credito_fijo(t) or (texto(em.get("Credit")) or "")[:90] or None),
                 "autor_url": None if dp else primer_enlace(em.get("Artist")),
                 "licencia": "Dominio público" if dp and not re.search("CC0", lic or "") else lic,
                 "licencia_url": em.get("LicenseUrl"),
@@ -76,6 +76,12 @@ def main():
                 "archivo": ENL[rel]["commons"],
             }
         time.sleep(3)
+    # Las imágenes de catálogos oficiales (alta_obras.py) no están en Commons: su crédito va aparte.
+    oficiales = os.path.join(DATOS, "imagenes_oficiales.json")
+    if os.path.exists(oficiales):
+        for rel, o in json.load(io.open(oficiales, encoding="utf-8")).items():
+            salida[rel] = {"autor": o["credito"], "autor_url": None, "licencia": o.get("licencia"), "licencia_url": None,
+                           "atribucion": True, "archivo": o["pagina"], "institucion": o.get("institucion")}
     json.dump(salida, io.open(os.path.join(DATOS, "creditos.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1, sort_keys=True)
     import collections

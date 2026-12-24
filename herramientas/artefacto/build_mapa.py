@@ -22,7 +22,7 @@ from geo import anillos, proyectar, lineas, proyectar_lineas
 # proporción de 1,74, prácticamente la del marco (16/9 = 1,78): así la vista del mundo
 # entero lo llena sin bandas negras.
 BB=(-180,-56,180,80); K=5.5
-PAIS={"Ciudad del Vaticano":"Vaticano","Florencia":"Italia","Venecia":"Italia","Vicenza":"Italia","Cerveteri":"Italia",
+PAIS={"Tours":"Francia","Estrasburgo":"Francia","Châlons-en-Champagne":"Francia","Ciudad del Vaticano":"Vaticano","Florencia":"Italia","Venecia":"Italia","Vicenza":"Italia","Cerveteri":"Italia",
  "Viena":"Austria","París":"Francia","Aix-en-Provence":"Francia","Londres":"Reino Unido",
  "Compton, Surrey":"Reino Unido","Newcastle upon Tyne":"Reino Unido","Edimburgo":"Reino Unido",
  "Oxford":"Reino Unido","Madrid":"España","San Lorenzo de El Escorial":"España","Praga":"Chequia",

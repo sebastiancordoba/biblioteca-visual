@@ -213,3 +213,7 @@ EXODO = [
   "bio": "Sin datos verificados sobre los mosaiquistas: ninguna de las fuentes consultadas los nombra. El promotor sí es conocido. Teodulfo, de familia visigoda de la Septimania, fue uno de los consejeros más escuchados de Carlomagno, obispo de Orleans de 799 a 818 y abad de Saint-Benoît-sur-Loire, a 5,5 km del oratorio. En sus poemas describió las salas de su residencia de Germigny, pintadas con las Estaciones, las siete Artes liberales y un mapamundi. Una Vida de san Máximo posterior a 820 comparó la capilla con la de Aquisgrán, aunque solo comparten la planta centrada; Heitz apunta que el arquitecto pudo venir de Armenia o ser Odón de Metz, el de la Capilla Palatina."
  }
 ]
+
+# Altas con fuentes (alta_obras.py).
+from data_altas_exodo import ALTAS_EXODO
+EXODO = EXODO + ALTAS_EXODO

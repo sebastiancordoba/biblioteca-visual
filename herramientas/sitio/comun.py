@@ -4,7 +4,7 @@ estáticas (paginas.py): de dónde sale cada imagen y a qué tamaño.
 
 Las dos piden las MISMAS miniaturas de Commons (1280 px en cuadrículas, 1920 px en grande),
 así que lo que el navegador ya descargó en una sirve en la otra."""
-import io, json, os, shutil, subprocess, unicodedata, urllib.parse
+import io, json, os, re, shutil, subprocess, unicodedata, urllib.parse
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BUILD = os.path.join(RAIZ, "build")
@@ -45,6 +45,11 @@ def ascii_(s):
     return unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode()
 
 
+def medidas(ruta):
+    s = subprocess.run(["sips", "-g", "pixelWidth", "-g", "pixelHeight", ruta], capture_output=True, text=True).stdout
+    return [int(n) for n in re.findall(r"pixel(?:Width|Height): (\d+)", s)] or [10 ** 6]
+
+
 def propia(rel):
     """Imagen que no está en Commons: se sirve como archivo del sitio. Devuelve su ruta
     relativa a la raíz del sitio y la crea si falta. Los retratos se copian tal cual (ya
@@ -58,7 +63,8 @@ def propia(rel):
     dst = os.path.join(SITIO, destino)
     if not os.path.exists(dst):
         os.makedirs(os.path.dirname(dst), exist_ok=True)
-        if rel.startswith("Autores/"):
+        # sips -Z también AGRANDA: una imagen que ya cabe en LADO_PROPIO se copia tal cual.
+        if rel.startswith("Autores/") or max(medidas(os.path.join(RAIZ, rel))) <= LADO_PROPIO:
             shutil.copyfile(os.path.join(RAIZ, rel), dst)
         else:
             subprocess.run(["sips", "-Z", str(LADO_PROPIO), "-s", "format", "jpeg",

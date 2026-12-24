@@ -134,8 +134,10 @@ def absoluta(rel, ancho=REJILLA):
 
 def con_notas(texto_):
     """Escapa el texto y convierte [1], [2, 3] en llamadas a las notas."""
-    return re.sub(r"\[(\d+(?:\s*[,–-]\s*\d+)*)\]",
-                  lambda m: "".join(f'<sup><a href="#f{n}">{n}</a></sup>' for n in re.findall(r"\d+", m.group(1))),
+    # Las llamadas seguidas ([1][2]) van en un solo <sup>, separadas por coma. Con una regla
+    # «sup + sup» en la hoja de estilo la coma salía también entre llamadas de frases distintas.
+    return re.sub(r"\[\d+(?:\s*[,–-]\s*\d+)*\](?:\[\d+(?:\s*[,–-]\s*\d+)*\])*",
+                  lambda m: "<sup>" + ",".join(f'<a href="#f{n}">{n}</a>' for n in re.findall(r"\d+", m.group(0))) + "</sup>",
                   e(texto_))
 
 
@@ -168,7 +170,7 @@ def credito(c):
         pre = "" if re.match(r"(?i)(photo|foto|photograph)", c["a"]) else "Foto: "
         partes.append(pre + enl(c.get("au"), c["a"]))
     partes.append(enl(c.get("lu"), c.get("l") or ""))
-    partes.append(enl(c.get("f"), "Wikimedia Commons"))
+    partes.append(enl(c.get("f"), c.get("i") or "Wikimedia Commons"))
     return f'<span class="credito">{" · ".join(p for p in partes if p)}</span>'
 
 

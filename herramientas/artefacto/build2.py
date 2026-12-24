@@ -63,7 +63,7 @@ nf="""      const wikiLinkEl = document.getElementById('panelWikiLink');
         const enl = (u, t) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t);
         credEl.innerHTML = !c ? '' :
           (c.a ? (/^(photo|foto|photograph)/i.test(c.a) ? '' : 'Foto: ') + enl(c.au, c.a) + ' · ' : '') +
-          enl(c.lu, c.l || '') + ' · ' + enl(c.f, 'Wikimedia Commons');
+          (c.l ? enl(c.lu, c.l) + ' · ' : '') + enl(c.f, c.i || 'Wikimedia Commons');
       }"""
 assert vf in doc; doc=doc.replace(vf,nf,1)
 

@@ -182,11 +182,14 @@ console.log('\n== enlace al original ==');
     'El Diluvio Universal':
       'ningún archivo de Commons coincide en dimensiones con el local',
   };
+  /* Las que no están en Commons llevan la foto del catálogo del museo: su original es esa
+     ficha, que va en el crédito de la vista (cred.i, la institución). */
   let sinEnlace = [], anotadas = 0, total = 0;
   for (const id of librosConObra) {
-    for (const d of BOOKS[id].details) {
+    for (const [k, d] of BOOKS[id].details.entries()) {
       total++;
       if (d.orig && /^https:\/\//.test(d.orig)) continue;
+      if ((((BOOKS[id].groups[k] || [])[0] || {}).cred || {}).i) { anotadas++; continue; }
       if (id === 'eros' && !d.orig) { anotadas++; continue; }
       if (SIN_ORIGEN[d.title]) { anotadas++; console.log(`   aviso  ${d.title} — ${SIN_ORIGEN[d.title]}`); }
       else sinEnlace.push(`${id}: ${d.title}`);

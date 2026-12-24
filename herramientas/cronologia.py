@@ -15,6 +15,10 @@ EXCEPCIONES = {
     "Las murallas de Troya": -2500,           # Troya II; el yacimiento arranca antes
 }
 
+def _romano(r):
+    v = [{"I": 1, "V": 5, "X": 10}[c] for c in r]
+    return sum(-x if i + 1 < len(v) and x < v[i + 1] else x for i, x in enumerate(v))
+
 def año(item):
     if item.get("title") in EXCEPCIONES:
         return EXCEPCIONES[item["title"]]
@@ -25,7 +29,12 @@ def año(item):
     ac = "a.C" in s or "a. C" in s or "aC" in s
     nums = [int(x) for x in re.findall(r"\d{2,4}", s)]
     if not nums:
-        return None
+        # Solo siglos: «s. II-I a.C.» es -200 y «s. XIII» es 1201 (el inicio del más antiguo).
+        antes = re.split(r"a\.? ?C", s)[0] if ac else s
+        sig = [_romano(r) for r in re.findall(r"\b[IVX]+\b", antes)]
+        if not sig or not re.search(r"\bs(?:iglos?|\.)", s):
+            return None
+        return -max(sig) * 100 if ac else (min(sig) - 1) * 100 + 1
     return -max(nums) if ac else min(nums)
 
 def etiqueta(a):

@@ -214,7 +214,6 @@ blockquote{border-left:2px solid var(--border-subtle);padding:2px 0 2px 18px;col
 .credito a:hover{color:var(--accent-gold)}
 
 /* dos notas seguidas: «1, 2», no «12» */
-sup + sup::before{content:",";margin-right:1px}
 
 /* temas */
 .pasajes{list-style:none;display:flex;flex-direction:column;gap:12px;max-width:80ch}
