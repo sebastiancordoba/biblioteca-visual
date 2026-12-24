@@ -14,6 +14,7 @@ from mapa import museo_de as _museo_de, MUSEOS as _MUSEOS     # mapa.py cambia d
 os.chdir(_cwd)
 from cronologia import año as _anio, etiqueta as _etq
 from data_autores import AUTORES as _AUTORES
+from fechas_alta import fechas as _fechas_alta
 from retratos import RETRATOS as _RETRATOS, SIN_RETRATO as _SIN_RETRATO
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # la raíz del repositorio
@@ -63,6 +64,10 @@ def main():
     # siguiente `};` — la portada, librosReales y medio montarLibro.
     s = re.sub(r"const BOOKS = \{\n[\s\S]*?\n    \};", "const BOOKS = {};", s, count=1)
 
+    # Cuándo entró cada obra (historial de git): la portada las ordena por esto.
+    altas = _fechas_alta([(l["id"], l["carpeta"], re.match(r"\d+", e["files"][0]).group(0))
+                          for l, es in _libros() for e in es])
+
     for libro, entries in _libros():
         book_id, folder = libro["id"], libro["carpeta"]
         details, groups, omitted = build(entries, folder)
@@ -76,6 +81,7 @@ def main():
         # de su archivo): se suma a las referencias que ya traiga la ficha.
         for d, g in zip(details, groups):
             num = re.match(r"\d+", os.path.basename(g[0]["src"])).group(0)
+            d["alta"] = altas[f"{book_id}:{num}"]
             for r in _REFS.get(f"{book_id}:{num}", []):
                 d.setdefault("referencias", [])
                 if r not in d["referencias"]: d["referencias"].append(r)

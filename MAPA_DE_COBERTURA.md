@@ -25,6 +25,7 @@ propia colección. El lote de complementos corrige ese desequilibrio.
 | 2–3 | El Edén | ✓ | El Bosco (26), Cranach (14), Durero (15), Cranach del Museo Soumaya (39), capilla del Éxodo de El Bagawat, Egipto (42b) |
 | 3 | Pecado original y expulsión | ✓ | Miguel Ángel, Sixtina (41) — el panel a 7,6 MP y la bóveda entera a 26,7 MP; la versión de 1,4 MP que circula no era la única |
 | 3 | La expulsión del Paraíso | ✓ | Masaccio (02) |
+| 3 | La vergüenza de Eva | ✓ | Rodin, Musée Rodin (67) |
 | 4 | Caín y Abel | ✓ | Tiziano (03), Cormon (06), Bouguereau, *El primer duelo*, Buenos Aires (46) |
 | 5 | Genealogías | — | |
 | 6–9 | El Diluvio | ✓✓ | Miguel Ángel (04), Turner (08), van Scorel (10), Watts (11), Danby (12), Cole (13), Poussin (31), Villalpando, Catedral de Puebla (40), cúpula de El Bagawat (42), mosaico de Misis, Adana (44), miniatura armenia de Isfahán, Jerusalén (47) |
@@ -71,7 +72,8 @@ XVI y XVIII, que son su columna vertebral— está casi vacío.
 | *previo* | El sacrificio de Ifigenia | ✓ | David, *La cólera de Aquiles* (03) |
 | I | Tetis suplica a Zeus | ✓ | Ingres, *Júpiter y Tetis* (02) |
 | I | Briseida arrebatada a Aquiles | ✓ | Giambattista Tiepolo, Villa Valmarana (20) |
-| III | Paris y Helena | ✓ | Jacques-Louis David, Louvre (19) · *Helena en las murallas* sigue sin fuente digna |
+| III | Helena en la puerta Escea y en las murallas | ✓✓ | Gustave Moreau, Musée Gustave Moreau: Cat. 42 a 12 MP (32) y Cat. 205 a 1 MP, con las versiones Cat. 58 y Cat. 135 (33) |
+| III | Paris y Helena | ✓ | Jacques-Louis David, Louvre (19) |
 | XXII | Aquiles vence a Héctor | ✓ | Benzoni, relieve del Met, 11,6 MP (22) — Atenea devolviéndole la lanza |
 | VI | Héctor y Andrómaca | ✓ | David (04), en clave de duelo posterior |
 | IX | **La embajada a Aquiles** | ✗ | Ingres, ENSBA — el gran hueco del poema, y en Commons solo a **0,8 MP**: hay que ir a la ENSBA o a la RMN |

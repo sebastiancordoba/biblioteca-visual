@@ -6,7 +6,7 @@ abre [`../index.html`](../index.html) y elige **Génesis** en el selector de lib
 
 ---
 
-## 🎨 Galería de la Colección (65 obras)
+## 🎨 Galería de la Colección (67 obras)
 
 | N° | Obra | Artista | Ubicación | Wikipedia | Archivo de Imagen |
 |---|---|---|---|---|---|
@@ -75,6 +75,8 @@ abre [`../index.html`](../index.html) y elige **Génesis** en el selector de lib
 | 63 | **El sacrificio de Melquisedec (boceto)** | Giovanni Battista Tiepolo (c. 1740) | Museo Nacional de Bellas Artes, Buenos Aires (2580) | [Wikipedia](https://es.wikipedia.org/wiki/Melquisedec) | [`63_El_sacrificio_de_Melquisedec_boceto.jpg`](./63_El_sacrificio_de_Melquisedec_boceto.jpg) |
 | 64 | **Caín** | Martín León Boneo (1859) | Museo Nacional de Bellas Artes, Buenos Aires (2861) | [Wikipedia](https://es.wikipedia.org/wiki/Mart%C3%ADn_Boneo) | [`64_Cain.jpg`](./64_Cain.jpg) |
 | 65 | **Lot y sus hijas** | Jean-François de Troy (1745) | Museo de Arte de Ponce, Ponce, Puerto Rico (65.0565) | [Wikipedia](https://es.wikipedia.org/wiki/Jean-Fran%C3%A7ois_de_Troy) | [`65_Lot_y_sus_hijas.jpg`](./65_Lot_y_sus_hijas.jpg) |
+| 66 | **Adán** | Auguste Rodin (1880-1881) | Musée Rodin, París (S.01303) | [Wikipedia](https://es.wikipedia.org/wiki/Auguste_Rodin) | [`66_Adan.jpg`](./66_Adan.jpg) |
+| 67 | **Eva** | Auguste Rodin (1881) | Musée Rodin, París (S.01302) | [Wikipedia](https://es.wikipedia.org/wiki/Auguste_Rodin) | [`67_Eva.jpg`](./67_Eva.jpg) |
 
 ---
 
@@ -1478,6 +1480,51 @@ El cuadro está fechado en 1745 y pertenece al Museo de Arte de Ponce, The Luis 
 #### Sobre el artista
 
 Jean-François de Troy nació en París en 1679 y murió en Roma en 1752. En 1724 pintaba escenas galantes como La liga, en la que un hombre se ofrece a atar la liga de una dama, tema erótico habitual en la Francia del siglo XVIII. En 1736 emprendió siete grandes diseños para tapices de la historia de Esther, que se tejieron en la manufactura de los Gobelinos. El Met conserva uno de los bocetos, El triunfo de Mardoqueo. Después pintó los modelos a tamaño real (1738-1739, Louvre), y los primeros tapices se tejieron entre 1741 y 1744. Para el Met, esos encargos de tapicería eran parte importante del trabajo de los pintores de historia, por su escala y su prestigio.
+
+---
+
+### 66. Adán — Auguste Rodin (1880-1881)
+
+![Adán](./66_Adan.jpg)
+*Adán — Auguste Rodin (1880-1881), jardín del Musée Rodin, París*
+
+**Ficha técnica:** Bronce, fundición de Susse de 1972 | 197 × 76 × 77 cm | Musée Rodin, París (S.01303)
+
+#### Lo que hace que destaque
+
+Rodin lo expuso en el Salón de 1881 con el título «La creación del hombre». Para el Musée Rodin, ese título y la pose delatan la influencia de Miguel Ángel, sobre todo la del Adán del techo de la Capilla Sixtina. La musculatura, muy desarrollada, sugiere una gran potencia física y contrasta con una postura de ser que sufre o está constreñido. El gesto cambia el sentido de la escena: este Adán señala el suelo e insiste en que pertenece a la tierra, mientras que Miguel Ángel mostraba el instante en que Dios le da la chispa de la vida. Es la materia del relato, donde Dios forma al hombre «del polvo de la tierra» (Gén 2, 7). Rodin repitió esa pose dolorosa en Las tres sombras, que coronan La puerta del Infierno.
+
+#### Contexto histórico
+
+En 1881 la administración de Bellas Artes le encargó dos grandes figuras, Adán y Eva, y Rodin propuso colocarlas a los lados de La puerta del Infierno. Para Adán aprovechó probablemente una obra que ya tenía, porque pudo exponerla en el Salón de ese mismo año. El museo fecha la concepción en 1880-1881. El ejemplar es posterior a la muerte del escultor: lo fundió Susse en 1972 para las colecciones del museo. El museo lo sitúa en su jardín de esculturas y advierte de que sus obras pueden salir en préstamo.
+
+#### Sobre el artista
+
+Auguste Rodin nació en París el 12 de noviembre de 1840, en una familia modesta. Estudió dibujo entre 1854 y 1857 y suspendió tres veces el ingreso en la Escuela de Bellas Artes. Vivió durante años de trabajos decorativos, entre ellos los que hizo desde 1864 en el taller de Carrier-Belleuse. En 1876 viajó a Italia, donde la obra de Miguel Ángel lo marcó profundamente. En 1877 lo acusaron de haber vaciado del natural La edad del bronce. En 1880 el Estado compró esa figura y le encargó La puerta del Infierno. Murió el 17 de noviembre de 1917 y está enterrado en Meudon.
+
+---
+
+### 67. Eva — Auguste Rodin (1881)
+
+![Eva](./67_Eva.jpg)
+*Eva, modelo grande — Auguste Rodin (1881), Musée Rodin, París*
+
+![Eva](./67b_Eva.jpg)
+*Eva junto a la roca, modelo grande — Auguste Rodin, fundición de Alexis Rudier de 1938 (S.01299), parque del Musée Rodin, París*
+
+**Ficha técnica:** Bronce, fundición a la arena de Alexis Rudier, anterior a 1952 | 172,2 × 52 × 64,5 cm | Musée Rodin, París (S.01302)
+
+#### Lo que hace que destaque
+
+Eva cruza los brazos sobre el pecho, baja la cabeza y se tapa la cara. El Museo de Bellas Artes de Lyon, que tiene otro ejemplar de 1905, la cataloga con dos palabras, tentación y vergüenza. Es lo que cuenta Génesis 3: después de comer del fruto, los dos ven que están desnudos y se esconden. Rodin la concibió como pareja de Adán, para colocar las dos figuras a los lados de La puerta del Infierno. Contó a Henri Dujardin-Beaumetz que veía cambiar el cuerpo de la modelo y corregía los contornos sin saber por qué, hasta que supo que estaba embarazada. Aquel accidente, dijo, ayudó mucho al carácter de la figura. La modelo empezó a pasar frío en el taller, fue faltando y dejó de ir: «por eso mi Eva está inacabada».
+
+#### Contexto histórico
+
+El Musée Rodin fecha el modelo en 1881. Este bronce es una fundición a la arena de Alexis Rudier, anterior a 1952, que el museo adquirió en 1968 y tiene en su exposición permanente. A tamaño natural, Eva se expuso en el Salón de 1899. El primer catálogo del museo, de 1919, ya incluía otro ejemplar, prestado por el Musée du Luxembourg. En el parque del museo hay además una segunda versión, Eva junto a la roca, fundida por Rudier en 1938.
+
+#### Sobre el artista
+
+Auguste Rodin nació en París en 1840 y murió en 1917. Suspendió tres veces el ingreso en la Escuela de Bellas Artes. Vivió de trabajos decorativos mientras hacía su propia obra. Entre 1871 y 1877 trabajó en Bruselas, y en 1876 viajó a Italia, donde estudió a Miguel Ángel. El encargo de La puerta del Infierno, en 1880, le dio independencia y un taller propio. En 1882 empezó a dar clase a Camille Claudel, que entró en su taller dos años después.
 
 ---
 

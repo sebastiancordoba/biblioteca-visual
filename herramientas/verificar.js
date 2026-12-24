@@ -108,6 +108,9 @@ const EXCEPCIONES_COMMONS = {
   'Moreau - Salomé, dite Salomé tatouée, Cat. 211.jpg': 'la reproducción fiel del museo (Joconde); segunda vista',
   'Supplice Fou-Tchou-Li.jpg': 'fotografía de 1905: documento, no hay otra reproducción',
   '97705 Hans Baldung Tod und Maedchen.jpg': 'la única imagen del dibujo de Berlín en Commons',
+  'Helen on the Ramparts of Troy (Cat. 205) - Gustave Moreau.jpg': 'la mayor en Commons de este lienzo; la de la base Joconde tiene 512 px',
+  'Moreau - Hélène sur les remparts de Troie, Cat. 58.jpg': 'la reproducción del museo (Joconde), la única; segunda vista',
+  'Moreau - Hélène sur les remparts de Troie, Cat. 135.jpg': 'la reproducción del museo (Joconde), la única; segunda vista',
 };
 const nombreCommons = rel => ENL[rel] ? decodeURIComponent(ENL[rel].original.split('/').pop()).replace(/_/g, ' ') : null;
 let small = 0;
@@ -179,16 +182,16 @@ console.log('\n== Botón Original del visor ==');
   check(malas === 0, `el original resuelve a un archivo real (${comprobadas} comprobadas, ${malas} rotas)`);
 }
 
-console.log('\n== Todas las obras, en el orden del banner ==');
+console.log('\n== Todas las obras, las más nuevas primero ==');
 {
   const rej = document.getElementById('inicioTodas');
   const orden = [...(rej.innerHTML || '').matchAll(/data-i="(\d+)"/g)].map(m => +m[1]);
   const n = BOOKS.inicio.details.length;
   check(orden.length === n && new Set(orden).size === n, `la rejilla trae las ${n} obras, cada una una vez (${orden.length})`);
-  const tituloBanner = (document.getElementById('bannerInfo').innerHTML.match(/banner-titulo">([^<]*)/) || [])[1];
-  const esc_ = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-  check(orden.length && esc_(BOOKS.inicio.details[orden[0]].title) === tituloBanner,
-        'la primera de la rejilla es la que abre el banner: el mismo orden');
+  const altas = orden.map(i => BOOKS.inicio.details[i].alta);
+  check(altas.every(a => /^\d{4}-\d\d-\d\dT[\d:]+Z$/.test(a || '')), 'todas las obras tienen fecha de alta');
+  check(altas.every((a, k) => !k || altas[k - 1] >= a), `van de la agregada más recientemente (${altas[0]}) a la más antigua (${altas[altas.length - 1]})`);
+  check(/Agregadas recientemente/.test(html), 'el subtítulo dice el orden que tiene la rejilla');
   const conSede = BOOKS.inicio.details.filter(d => d.sede).length;
   /* Sin sede solo pueden quedar las que de verdad no la tienen: colección particular,
      paradero desconocido, un libro impreso. Un margen fijo («n - 5») se quedaba corto al
