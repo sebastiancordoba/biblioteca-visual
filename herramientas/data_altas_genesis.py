@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 # Obras dadas de alta con alta_obras.py, desde fichas redactadas con fuentes.
 # El texto con sus notas y fuentes está en herramientas/sitio/datos/obras_fuentes.json.
+null, true, false = None, True, False
 ALTAS_GENESIS = [
  {
   "files": [
@@ -291,5 +292,59 @@ ALTAS_GENESIS = [
   "analysis": "El Museo de Arte de Ponce la define como un festín de frivolidad rococó envuelto en un relato veterotestamentario de incesto y supervivencia (Gén 19, 30-38). La mujer de Lot, convertida en estatua de sal por mirar atrás, aparece solo como un detalle insignificante más allá de la boca de la cueva. Las hijas, convencidas de ser las últimas mujeres de la tierra, emborrachan a su padre para concebir. En el lienzo, Lot, ebrio, mira a una hija con el pecho descubierto que yace sobre su regazo y juega con su mano izquierda. Aprovechando la distracción, la otra le vuelve a llenar la copa por detrás. El tono conecta con la pintura galante del propio De Troy, como La liga (1724), una escena de seducción del Met.",
   "history": "El cuadro está fechado en 1745 y pertenece al Museo de Arte de Ponce, The Luis A. Ferré Foundation, con el número de objeto 65.0565. Es un óleo sobre tela de 97,5 × 133,7 cm. El museo lo publica también en Google Arts & Culture, de donde procede la reproducción de Commons, de 6000 × 4363 píxeles. En 1748 Joseph-Marie Vien grabó al aguafuerte un Lot y sus hijas según De Troy, que conserva la National Gallery of Art de Washington (2013.13.9). Sin datos verificados sobre la procedencia anterior del lienzo ni sobre la fecha exacta de su entrada en Ponce: la ficha del eMuseum solo da la línea de crédito de la fundación.",
   "bio": "Jean-François de Troy nació en París en 1679 y murió en Roma en 1752. En 1724 pintaba escenas galantes como La liga, en la que un hombre se ofrece a atar la liga de una dama, tema erótico habitual en la Francia del siglo XVIII. En 1736 emprendió siete grandes diseños para tapices de la historia de Esther, que se tejieron en la manufactura de los Gobelinos. El Met conserva uno de los bocetos, El triunfo de Mardoqueo. Después pintó los modelos a tamaño real (1738-1739, Louvre), y los primeros tapices se tejieron entre 1741 y 1744. Para el Met, esos encargos de tapicería eran parte importante del trabajo de los pintores de historia, por su escala y su prestigio."
+ },
+ {
+  "files": [
+   "66_Adan.jpg"
+  ],
+  "views": [
+   "Adán — Auguste Rodin (1880-1881), jardín del Musée Rodin, París"
+  ],
+  "title": "Adán",
+  "artist": "Auguste Rodin (1880-1881)",
+  "meta": "Bronce, fundición de Susse de 1972 | 197 × 76 × 77 cm | Musée Rodin, París (S.01303)",
+  "wikiUrl": "https://es.wikipedia.org/wiki/Auguste_Rodin",
+  "snippet": "Miguel Ángel pintó a Adán recibiendo la vida; Rodin lo pone en pie, encogido y con el dedo hacia el suelo. Es el hombre del Génesis visto desde la tierra de la que salió.",
+  "analysis": "Rodin lo expuso en el Salón de 1881 con el título «La creación del hombre». Para el Musée Rodin, ese título y la pose delatan la influencia de Miguel Ángel, sobre todo la del Adán del techo de la Capilla Sixtina. La musculatura, muy desarrollada, sugiere una gran potencia física y contrasta con una postura de ser que sufre o está constreñido. El gesto cambia el sentido de la escena: este Adán señala el suelo e insiste en que pertenece a la tierra, mientras que Miguel Ángel mostraba el instante en que Dios le da la chispa de la vida. Es la materia del relato, donde Dios forma al hombre «del polvo de la tierra» (Gén 2, 7). Rodin repitió esa pose dolorosa en Las tres sombras, que coronan La puerta del Infierno.",
+  "history": "En 1881 la administración de Bellas Artes le encargó dos grandes figuras, Adán y Eva, y Rodin propuso colocarlas a los lados de La puerta del Infierno. Para Adán aprovechó probablemente una obra que ya tenía, porque pudo exponerla en el Salón de ese mismo año. El museo fecha la concepción en 1880-1881. El ejemplar es posterior a la muerte del escultor: lo fundió Susse en 1972 para las colecciones del museo. El museo lo sitúa en su jardín de esculturas y advierte de que sus obras pueden salir en préstamo.",
+  "bio": "Auguste Rodin nació en París el 12 de noviembre de 1840, en una familia modesta. Estudió dibujo entre 1854 y 1857 y suspendió tres veces el ingreso en la Escuela de Bellas Artes. Vivió durante años de trabajos decorativos, entre ellos los que hizo desde 1864 en el taller de Carrier-Belleuse. En 1876 viajó a Italia, donde la obra de Miguel Ángel lo marcó profundamente. En 1877 lo acusaron de haber vaciado del natural La edad del bronce. En 1880 el Estado compró esa figura y le encargó La puerta del Infierno. Murió el 17 de noviembre de 1917 y está enterrado en Meudon.",
+  "referencias": [
+   {
+    "libro": "genesis",
+    "donde": "Génesis 2, 7 (Dios forma al hombre del polvo de la tierra)",
+    "cita": {
+     "es": "Entonces Jehová Dios formó al hombre del polvo de la tierra, y sopló en su nariz aliento de vida, y fue el hombre un ser viviente.",
+     "autor": "Génesis 2, 7 · Reina-Valera 1960"
+    }
+   }
+  ]
+ },
+ {
+  "files": [
+   "67_Eva.jpg",
+   "67b_Eva.jpg"
+  ],
+  "views": [
+   "Eva, modelo grande — Auguste Rodin (1881), Musée Rodin, París",
+   "Eva junto a la roca, modelo grande — Auguste Rodin, fundición de Alexis Rudier de 1938 (S.01299), parque del Musée Rodin, París"
+  ],
+  "title": "Eva",
+  "artist": "Auguste Rodin (1881)",
+  "meta": "Bronce, fundición a la arena de Alexis Rudier, anterior a 1952 | 172,2 × 52 × 64,5 cm | Musée Rodin, París (S.01302)",
+  "wikiUrl": "https://es.wikipedia.org/wiki/Auguste_Rodin",
+  "snippet": "No hay manzana ni serpiente: solo una mujer que se cierra sobre sí misma y esconde la cara. Es la vergüenza de Génesis 3 hecha cuerpo, y quedó sin terminar porque la modelo estaba embarazada.",
+  "analysis": "Eva cruza los brazos sobre el pecho, baja la cabeza y se tapa la cara. El Museo de Bellas Artes de Lyon, que tiene otro ejemplar de 1905, la cataloga con dos palabras, tentación y vergüenza. Es lo que cuenta Génesis 3: después de comer del fruto, los dos ven que están desnudos y se esconden. Rodin la concibió como pareja de Adán, para colocar las dos figuras a los lados de La puerta del Infierno. Contó a Henri Dujardin-Beaumetz que veía cambiar el cuerpo de la modelo y corregía los contornos sin saber por qué, hasta que supo que estaba embarazada. Aquel accidente, dijo, ayudó mucho al carácter de la figura. La modelo empezó a pasar frío en el taller, fue faltando y dejó de ir: «por eso mi Eva está inacabada».",
+  "history": "El Musée Rodin fecha el modelo en 1881. Este bronce es una fundición a la arena de Alexis Rudier, anterior a 1952, que el museo adquirió en 1968 y tiene en su exposición permanente. A tamaño natural, Eva se expuso en el Salón de 1899. El primer catálogo del museo, de 1919, ya incluía otro ejemplar, prestado por el Musée du Luxembourg. En el parque del museo hay además una segunda versión, Eva junto a la roca, fundida por Rudier en 1938.",
+  "bio": "Auguste Rodin nació en París en 1840 y murió en 1917. Suspendió tres veces el ingreso en la Escuela de Bellas Artes. Vivió de trabajos decorativos mientras hacía su propia obra. Entre 1871 y 1877 trabajó en Bruselas, y en 1876 viajó a Italia, donde estudió a Miguel Ángel. El encargo de La puerta del Infierno, en 1880, le dio independencia y un taller propio. En 1882 empezó a dar clase a Camille Claudel, que entró en su taller dos años después.",
+  "referencias": [
+   {
+    "libro": "genesis",
+    "donde": "Génesis 3, 7-10 (Adán y Eva se descubren desnudos y se esconden de Dios)",
+    "cita": {
+     "es": "Entonces fueron abiertos los ojos de ambos, y conocieron que estaban desnudos;",
+     "autor": "Génesis 3, 7 · Reina-Valera 1960"
+    }
+   }
+  ]
  }
 ]

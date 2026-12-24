@@ -8976,6 +8976,134 @@
   "notas": "Reproducción institucional (GAC/Ponce), 6000 × 4363 px. Es la de más resolución del lote.",
   "retirado": []
  },
+ "genesis:66": {
+  "analysis": "Rodin lo expuso en el Salón de 1881 con el título «La creación del hombre» [1]. Para el Musée Rodin, ese título y la pose delatan la influencia de Miguel Ángel, sobre todo la del Adán del techo de la Capilla Sixtina [1]. La musculatura, muy desarrollada, sugiere una gran potencia física y contrasta con una postura de ser que sufre o está constreñido [1]. El gesto cambia el sentido de la escena: este Adán señala el suelo e insiste en que pertenece a la tierra, mientras que Miguel Ángel mostraba el instante en que Dios le da la chispa de la vida [1]. Es la materia del relato, donde Dios forma al hombre «del polvo de la tierra» (Gén 2, 7) [2]. Rodin repitió esa pose dolorosa en Las tres sombras, que coronan La puerta del Infierno [3].",
+  "bio": "Auguste Rodin nació en París el 12 de noviembre de 1840, en una familia modesta [4]. Estudió dibujo entre 1854 y 1857 y suspendió tres veces el ingreso en la Escuela de Bellas Artes [4]. Vivió durante años de trabajos decorativos, entre ellos los que hizo desde 1864 en el taller de Carrier-Belleuse [4]. En 1876 viajó a Italia, donde la obra de Miguel Ángel lo marcó profundamente [4]. En 1877 lo acusaron de haber vaciado del natural La edad del bronce [4]. En 1880 el Estado compró esa figura y le encargó La puerta del Infierno [4]. Murió el 17 de noviembre de 1917 y está enterrado en Meudon [4].",
+  "discrepancias": [
+   "La fecha 1880-1881 es la del modelo; el bronce del museo se fundió en 1972 [1].",
+   "La fotografía de Commons no da número de inventario [5]. La identificación con el S.01303 se apoya en que está tomada en el jardín, donde el museo sitúa este ejemplar [1]."
+  ],
+  "fuentes": [
+   {
+    "autor": null,
+    "n": 1,
+    "obra": "Musée Rodin, París, colecciones",
+    "titulo": "Adam (S.01303)",
+    "url": "https://www.musee-rodin.fr/musee/collections/oeuvres/adam"
+   },
+   {
+    "autor": null,
+    "n": 2,
+    "obra": "Blue Letter Bible",
+    "titulo": "Génesis 2 (Reina-Valera 1960)",
+    "url": "https://www.blueletterbible.org/rvr60/gen/2/7/"
+   },
+   {
+    "autor": null,
+    "n": 3,
+    "obra": "Musée Rodin, París, colecciones",
+    "titulo": "Les Trois Ombres (S.01191)",
+    "url": "https://www.musee-rodin.fr/musee/collections/oeuvres/trois-ombres"
+   },
+   {
+    "autor": null,
+    "n": 4,
+    "obra": "Musée Rodin, París",
+    "titulo": "1840 - 2015 (cronología de Rodin)",
+    "url": "https://www.musee-rodin.fr/en/resources/rodin-life/1840-2015"
+   },
+   {
+    "autor": "Jason Riedy",
+    "n": 5,
+    "obra": "Wikimedia Commons (fotografía, 13 de septiembre de 2017)",
+    "titulo": "File:Musée Rodin (37015843916).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Rodin_(37015843916).jpg"
+   }
+  ],
+  "history": "En 1881 la administración de Bellas Artes le encargó dos grandes figuras, Adán y Eva, y Rodin propuso colocarlas a los lados de La puerta del Infierno [1]. Para Adán aprovechó probablemente una obra que ya tenía, porque pudo exponerla en el Salón de ese mismo año [1]. El museo fecha la concepción en 1880-1881 [1]. El ejemplar es posterior a la muerte del escultor: lo fundió Susse en 1972 para las colecciones del museo [1]. El museo lo sitúa en su jardín de esculturas y advierte de que sus obras pueden salir en préstamo [1].",
+  "id": "genesis:66",
+  "meta": "Bronce, fundición de Susse de 1972 | 197 × 76 × 77 cm | Musée Rodin, París (S.01303)",
+  "notas": "",
+  "retirado": []
+ },
+ "genesis:67": {
+  "analysis": "Eva cruza los brazos sobre el pecho, baja la cabeza y se tapa la cara [8]. El Museo de Bellas Artes de Lyon, que tiene otro ejemplar de 1905, la cataloga con dos palabras, tentación y vergüenza [7]. Es lo que cuenta Génesis 3: después de comer del fruto, los dos ven que están desnudos y se esconden [6]. Rodin la concibió como pareja de Adán, para colocar las dos figuras a los lados de La puerta del Infierno [2][3]. Contó a Henri Dujardin-Beaumetz que veía cambiar el cuerpo de la modelo y corregía los contornos sin saber por qué, hasta que supo que estaba embarazada [4]. Aquel accidente, dijo, ayudó mucho al carácter de la figura [4]. La modelo empezó a pasar frío en el taller, fue faltando y dejó de ir: «por eso mi Eva está inacabada» [4].",
+  "bio": "Auguste Rodin nació en París en 1840 y murió en 1917 [5]. Suspendió tres veces el ingreso en la Escuela de Bellas Artes [5]. Vivió de trabajos decorativos mientras hacía su propia obra [5]. Entre 1871 y 1877 trabajó en Bruselas, y en 1876 viajó a Italia, donde estudió a Miguel Ángel [5]. El encargo de La puerta del Infierno, en 1880, le dio independencia y un taller propio [5]. En 1882 empezó a dar clase a Camille Claudel, que entró en su taller dos años después [5].",
+  "discrepancias": [
+   "El museo tiene varios bronces del modelo grande y la fotografía de Commons no da el número de inventario [8]. No se puede asegurar que el fotografiado sea el S.01302, aunque el modelo es el mismo.",
+   "Los datos del S.01302 proceden de la ficha del museo leída a través de un buscador, porque su catálogo no admite consultas automáticas [1]."
+  ],
+  "fuentes": [
+   {
+    "autor": null,
+    "n": 1,
+    "obra": "Musée Rodin, París, catálogo de colecciones",
+    "titulo": "Ève, grand modèle (S.01302)",
+    "url": "https://collections.musee-rodin.fr/fr/document/eve-grand-modele/6385d6ad05c32181005b0caf"
+   },
+   {
+    "autor": null,
+    "n": 2,
+    "obra": "Musée Rodin, París, colecciones",
+    "titulo": "Adam (S.01303)",
+    "url": "https://www.musee-rodin.fr/musee/collections/oeuvres/adam"
+   },
+   {
+    "autor": "Léonce Bénédite",
+    "n": 3,
+    "obra": "Musée Rodin; Internet Archive",
+    "titulo": "Catalogue sommaire des œuvres d'Auguste Rodin et autres œuvres d'art de la donation Rodin (1919), n.º 120",
+    "url": "https://archive.org/details/museerodincatalo00rodi"
+   },
+   {
+    "autor": "Henri Dujardin-Beaumetz",
+    "n": 4,
+    "obra": "rodin-web.org",
+    "titulo": "Entretiens avec Rodin (1913), citado en «Adam and Eve»",
+    "url": "http://rodin-web.org/works/1881_adam_eve.htm"
+   },
+   {
+    "autor": null,
+    "n": 5,
+    "obra": "Musée Rodin, París",
+    "titulo": "1840 - 2015 (cronología de Rodin)",
+    "url": "https://www.musee-rodin.fr/en/resources/rodin-life/1840-2015"
+   },
+   {
+    "autor": null,
+    "n": 6,
+    "obra": "Blue Letter Bible",
+    "titulo": "Génesis 3 (Reina-Valera 1960)",
+    "url": "https://www.blueletterbible.org/rvr60/gen/3/7/"
+   },
+   {
+    "autor": null,
+    "n": 7,
+    "obra": "Musée des Beaux-Arts de Lyon, colecciones",
+    "titulo": "Ève (B 762)",
+    "url": "https://collections.mba-lyon.fr/fr/notice/b-762-eve-386361f1-26f4-4908-9bc9-5092a1d88d1b"
+   },
+   {
+    "autor": "Sailko",
+    "n": 8,
+    "obra": "Wikimedia Commons (fotografía, 11 de diciembre de 2021)",
+    "titulo": "File:Auguste rodin, eva, modello grande, 1881 (parigi, museo rodin) 02.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Auguste_rodin,_eva,_modello_grande,_1881_(parigi,_museo_rodin)_02.jpg"
+   },
+   {
+    "autor": "Jean-Pierre Dalbéra",
+    "n": 9,
+    "obra": "Wikimedia Commons (fotografía, 27 de febrero de 2022)",
+    "titulo": "«Ève au rocher» d'Auguste Rodin (Musée Rodin, Paris), S.01299",
+    "url": "https://commons.wikimedia.org/wiki/File:%22%C3%88ve_au_rocher%22_d%27Auguste_Rodin_(Mus%C3%A9e_Rodin,_Paris)_(51915676504).jpg"
+   }
+  ],
+  "history": "El Musée Rodin fecha el modelo en 1881 [1]. Este bronce es una fundición a la arena de Alexis Rudier, anterior a 1952, que el museo adquirió en 1968 y tiene en su exposición permanente [1]. A tamaño natural, Eva se expuso en el Salón de 1899 [3]. El primer catálogo del museo, de 1919, ya incluía otro ejemplar, prestado por el Musée du Luxembourg [3]. En el parque del museo hay además una segunda versión, Eva junto a la roca, fundida por Rudier en 1938 [9].",
+  "id": "genesis:67",
+  "meta": "Bronce, fundición a la arena de Alexis Rudier, anterior a 1952 | 172,2 × 52 × 64,5 cm | Musée Rodin, París (S.01302)",
+  "notas": "",
+  "retirado": []
+ },
  "gilgamesh:01": {
   "analysis": "Es el fragmento de la esquina superior derecha de una tablilla de arcilla neoasiria del siglo VII a.C., escrita en dos columnas por cada cara, que contiene la tablilla XI de la Epopeya de Gilgamesh [1]. En ella Ūta-napišti cuenta cómo Ea, sin hablar directamente, repitió el plan de los dioses a «un cerco de cañas» y le ordenó subir a la nave «la simiente de todos los seres vivos» [2]. El diluvio sopla seis días y siete noches, tras los cuales «toda la gente se había vuelto arcilla»; la nave queda varada en el monte Nimuš [2]. Al séptimo día suelta una paloma y una golondrina, que vuelven, y un cuervo, que no regresa porque ve bajar las aguas; después sacrifica en la cumbre y los dioses se reúnen «como moscas» en torno al oferente [2]. El museo la llama el texto cuneiforme más famoso, por su semejanza con el Diluvio del Génesis [1].",
   "bio": "Procede del conjunto llamado Biblioteca de Asurbanipal: más de 30.000 tablillas y fragmentos hallados en Nínive, en el norte del actual Irak, capital del rey que gobernó de 669 a c. 631 a.C. [4]. Se excavaron desde la década de 1840 hasta la de 1930, y no se encontraron en su posición original [4]. Nínive ardió hacia 612 a.C., y el fuego, en la mayoría de los casos, endureció la arcilla en vez de destruirla [4]. La versión «canónica» del poema, conocida por unos 75 manuscritos —el más antiguo, asirio del siglo VIII a.C.—, se atribuye a una figura esquiva llamada Sîn-lēqi-unninni, y reelabora episodios de cinco relatos sumerios anteriores sobre Gilgameš [5].",
@@ -11209,6 +11337,126 @@
   "id": "iliada:31",
   "meta": "Óleo sobre lienzo | 102,2 × 128,9 cm | Museum of New Zealand Te Papa Tongarewa, Wellington (1936-0012-83)",
   "notas": "Reproducción institucional de Te Papa (MA_I12), sin restricciones de derechos conocidas, a 4590 × 3624 px. No he comprobado si Te Papa ofrece para descarga un archivo mayor. Primera sede de Oceanía. El canto XVIII ya estaba en la colección con Van Dyck, pero en otro episodio.",
+  "retirado": []
+ },
+ "iliada:32": {
+  "analysis": "La base de los museos de Francia la describe como un «esbozo casi abstracto» sobre el tema de Helena [1]. Reconoce en ella a una mujer coronada, la muralla y la puerta de Troya, sangre y humo, y da como fuente la Ilíada [1]. El museo cuenta estos lienzos entre las variantes sorprendentes, cercanas a la abstracción, con que Moreau volvió al tema hasta su muerte [5]. El lugar es el del canto III: avisada por Iris, Helena sale llorando y llega a las puertas Esceas, donde Príamo y los ancianos miran la llanura desde la torre (III, 139-160) [2]. Los ancianos se dicen en voz baja que no es reprensible sufrir tanto tiempo por una mujer cuyo rostro se parece al de las diosas [2]. Moreau se aparta del poema en un punto: allí Helena llega durante una tregua, con los ejércitos sentados y las lanzas clavadas en el suelo [2]. En un dibujo preparatorio anotó otra idea: Helena pasa por la muralla entre guerreros muertos, y unas troyanas velan los cuerpos [3].",
+  "bio": "Gustave Moreau nació en París el 6 de abril de 1826, hijo del arquitecto Louis Moreau [4]. Se preparó con el pintor neoclásico François-Édouard Picot y dejó la Escuela de Bellas Artes en 1849, tras su segundo fracaso en el Premio de Roma [4]. Entre 1857 y 1859 volvió a Italia, donde copió a Miguel Ángel, Veronés, Rafael y Correggio y descubrió a Carpaccio [4]. Desde 1892 enseñó en la Escuela de Bellas Artes, con Rouault, Matisse y Marquet entre sus alumnos [4]. En 1895 hizo transformar la casa familiar de la rue de La Rochefoucauld para que fuera museo después de su muerte [4]. Murió el 18 de abril de 1898 [4].",
+  "discrepancias": [
+   "El catálogo de dibujos del museo la llama «Hélène à la porte de Scée» [3]; aquí se sigue el título de la ficha oficial, «Hélène à la porte Scée» [1]."
+  ],
+  "fuentes": [
+   {
+    "autor": null,
+    "n": 1,
+    "obra": "POP, base Joconde, Ministerio de Cultura de Francia",
+    "titulo": "Hélène à la porte Scée (Cat. 42), notice 50410004301",
+    "url": "https://pop.culture.gouv.fr/notice/joconde/50410004301"
+   },
+   {
+    "autor": "Homero",
+    "n": 2,
+    "obra": "Wikisource",
+    "titulo": "La Ilíada, canto III (trad. de Luis Segalá y Estalella)",
+    "url": "https://es.wikisource.org/wiki/La_Il%C3%ADada_-_Canto_3"
+   },
+   {
+    "autor": "Marie-Cécile Forest (dir.)",
+    "n": 3,
+    "obra": "Musée national Gustave Moreau, Catalogue sommaire des dessins",
+    "titulo": "Hélène (Des. 131)",
+    "url": "https://dessins-musee-moreau.fr/selection/page_notice-ok.php?myPos=1&NoticeId=131"
+   },
+   {
+    "autor": null,
+    "n": 4,
+    "obra": "Musée national Gustave Moreau, París",
+    "titulo": "Biographie de Gustave Moreau",
+    "url": "https://musee-moreau.fr/fr/biographie"
+   },
+   {
+    "autor": null,
+    "n": 5,
+    "obra": "Musée national Gustave Moreau, París",
+    "titulo": "Gustave Moreau. Hélène de Troie, la beauté en majesté (exposición, 2012)",
+    "url": "https://musee-moreau.fr/fr/agenda/evenement/helene-de-troie-la-beaute-en-majeste"
+   },
+   {
+    "autor": null,
+    "n": 6,
+    "obra": "Musée national Gustave Moreau, París",
+    "titulo": "Hélène à la porte de Scée (conferencia, 23 de febrero de 2020)",
+    "url": "https://musee-moreau.fr/fr/agenda/event/helene-la-porte-de-scee"
+   }
+  ],
+  "history": "La ficha oficial la fecha hacia 1888 y la relaciona con otra pintura del mismo tema, expuesta en el Salón de 1880 [1]. Ese Salón, al que llevó Helena y Galatea, fue el último en el que participó Moreau [4]. El estudio a lápiz para este lienzo, de 8 × 13,2 cm, es el dibujo Des. 131 del museo [3]. El cuadro se quedó con el pintor y llegó al Estado con su legado: adquisición de 1898, entrada material en 1902 [1]. En 2020 el museo dio una conferencia delante de la obra, colgada en la segunda planta [6].",
+  "id": "iliada:32",
+  "meta": "Óleo sobre lienzo | 72 × 100 cm | Musée Gustave Moreau, París (Cat. 42)",
+  "notas": "",
+  "retirado": []
+ },
+ "iliada:33": {
+  "analysis": "Helena aparece coronada en la fortificación de Troya, al crepúsculo y con cadáveres, según la ficha oficial, que da como fuente la Ilíada [1]. El pasaje es el del canto III: Helena acude a la torre de las puertas Esceas y desde allí le nombra a Príamo los jefes aqueos [2]. En el poema es una mujer que llora y desearía haber muerto antes de seguir a Paris [2]. Los muertos los pone Moreau, porque Homero sitúa la escena en una tregua [2]. Huysmans describió así la versión que vio en el Salón de 1880: de pie, recta, con una gran flor en la mano y montones de cadáveres con flechas a sus pies, «semejante a una divinidad maléfica» [3]. El museo habla de una Helena que pasea su hastío por la muralla mientras los cadáveres se amontonan a sus pies [7]. Conserva otras versiones al óleo con el mismo título, como la Cat. 58, de 100 × 61 cm [4], y la Cat. 135, de 63 × 30 cm [5].",
+  "bio": "Gustave Moreau nació en París en 1826 y murió en la misma ciudad en 1898 [1]. Dejó la Escuela de Bellas Artes en 1849 y se hizo amigo de Théodore Chassériau, cuya influencia fue capital para él [6]. Volvió al Salón en 1864 con Edipo y la esfinge [6]. En 1869 la crítica lo trató con dureza y no expuso de nuevo hasta 1876, el año de Salomé bailando y La aparición [6]. Fue elegido miembro de la Academia de Bellas Artes en 1888 [6]. Su casa y taller de la rue de La Rochefoucauld son hoy el museo que lleva su nombre [6].",
+  "discrepancias": [
+   "Fecha: la ficha oficial solo dice «último cuarto del siglo XIX» [1]. Para que la cronología pueda ordenarla se pone «c. 1876-1898», con la muerte del pintor como límite.",
+   "No es el cuadro del Salón de 1880, con el que se confunde a menudo: la ficha lo trata como obra relacionada [1]."
+  ],
+  "fuentes": [
+   {
+    "autor": null,
+    "n": 1,
+    "obra": "POP, base Joconde, Ministerio de Cultura de Francia",
+    "titulo": "Hélène sur les remparts de Troie (Cat. 205), notice 50410000478",
+    "url": "https://pop.culture.gouv.fr/notice/joconde/50410000478"
+   },
+   {
+    "autor": "Homero",
+    "n": 2,
+    "obra": "Wikisource",
+    "titulo": "La Ilíada, canto III (trad. de Luis Segalá y Estalella)",
+    "url": "https://es.wikisource.org/wiki/La_Il%C3%ADada_-_Canto_3"
+   },
+   {
+    "autor": "Eugenia Enache",
+    "n": 3,
+    "obra": "Diacronia",
+    "titulo": "Huysmans, critique d'art et écrivain (cita «Le Salon officiel de 1880», de L'Art moderne)",
+    "url": "https://www.diacronia.ro/indexing/details/A23768/pdf"
+   },
+   {
+    "autor": null,
+    "n": 4,
+    "obra": "POP, base Joconde, Ministerio de Cultura de Francia",
+    "titulo": "Hélène sur les remparts de Troie (Cat. 58), notice 50410000505",
+    "url": "https://pop.culture.gouv.fr/notice/joconde/50410000505"
+   },
+   {
+    "autor": null,
+    "n": 5,
+    "obra": "POP, base Joconde, Ministerio de Cultura de Francia",
+    "titulo": "Hélène sur les remparts de Troie (Cat. 135), notice 50410000371",
+    "url": "https://pop.culture.gouv.fr/notice/joconde/50410000371"
+   },
+   {
+    "autor": null,
+    "n": 6,
+    "obra": "Musée national Gustave Moreau, París",
+    "titulo": "Biographie de Gustave Moreau",
+    "url": "https://musee-moreau.fr/fr/biographie"
+   },
+   {
+    "autor": null,
+    "n": 7,
+    "obra": "Musée national Gustave Moreau, París",
+    "titulo": "Gustave Moreau. Hélène de Troie, la beauté en majesté (exposición, 2012)",
+    "url": "https://musee-moreau.fr/fr/agenda/evenement/helene-de-troie-la-beaute-en-majeste"
+   }
+  ],
+  "history": "La ficha oficial la data en el último cuarto del siglo XIX y la relaciona con la pintura del mismo tema del Salón de 1880, que es otro cuadro [1]. Aquel lienzo, el más célebre, se vendió en 1885 al coleccionista Jules Beer y desapareció en el mercado del arte en 1913; hoy solo se conoce por fotografías [7]. Moreau siguió repitiendo y variando la figura hasta su muerte [7]. Esta versión está firmada abajo a la izquierda [1]. Procede de la colección del propio artista y llegó al Estado con su legado: adquisición de 1898, entrada material en 1902 [1].",
+  "id": "iliada:33",
+  "meta": "Óleo sobre lienzo | 95 × 50 cm | Musée Gustave Moreau, París (Cat. 205)",
+  "notas": "",
   "retirado": []
  },
  "levitico:01": {

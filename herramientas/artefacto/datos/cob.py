@@ -1,8 +1,8 @@
 {
  "Génesis":("50 capítulos. La colección cubría solo del 1 al 11; la historia patriarcal —el asunto del propio ensayo de la colección— estaba entera vacía.","Cap.",[
-  ("1","Creación; el Anciano de los Días","si","Blake"),("1–2","La creación de Adán","si","Miguel Ángel"),
+  ("1","Creación; el Anciano de los Días","si","Blake"),("1–2","La creación de Adán","si","Miguel Ángel · Rodin"),
   ("2","La creación de Eva","si","Mural de Narga Selassie, Etiopía"),
-  ("2–3","El Edén","si","El Bosco · Cranach · Durero · El Bagawat, Egipto"),("3","La expulsión del Paraíso","si","Masaccio"),
+  ("2–3","El Edén","si","El Bosco · Cranach · Durero · El Bagawat, Egipto"),("3","La expulsión del Paraíso","si","Masaccio"),("3","La vergüenza de Eva","si","Rodin"),
   ("3","Pecado original y expulsión","no","Miguel Ángel, Sixtina — solo 1,4 MP"),
   ("4","Caín y Abel","si","Tiziano · Cormon · Bouguereau, Buenos Aires"),
   ("6–9","El Diluvio","si","Miguel Ángel · Turner · van Scorel · Watts · Danby · Cole · mosaico de Misis · miniatura armenia"),
@@ -21,7 +21,7 @@
   ("previo","El juicio de Paris","si","Rubens, National Gallery"),
   ("previo","El sacrificio de Ifigenia","si","Jacques-Louis David"),
   ("I","Tetis suplica a Zeus","si","Ingres"),("I","Briseida arrebatada a Aquiles","no","Giambattista Tiepolo"),
-  ("III","Helena en las murallas","no","en Commons solo a 0,2 MP"),
+  ("III","Helena en las murallas","si","Gustave Moreau, dos lienzos de su museo"),
   ("VI","Héctor y Andrómaca","si","Jacques-Louis David"),
   ("IX","La embajada a Aquiles","no","Ingres, ENSBA — el mayor hueco del poema; en Commons a 0,8 MP"),
   ("X","La Dolonía","si","Casco de colmillos de jabalí"),

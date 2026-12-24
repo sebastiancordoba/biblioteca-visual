@@ -847,6 +847,30 @@
   "licencia": "Dominio público",
   "licencia_url": null
  },
+ "Génesis/66_Adan.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Rodin_(37015843916).jpg",
+  "atribucion": true,
+  "autor": "Jason Riedy from East Point, GA, USA",
+  "autor_url": "https://www.flickr.com/people/66142667@N00",
+  "licencia": "CC BY 2.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "Génesis/67_Eva.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Auguste_rodin,_eva,_modello_grande,_1881_(parigi,_museo_rodin)_02.jpg",
+  "atribucion": true,
+  "autor": "Francesco Bini",
+  "autor_url": "https://commons.wikimedia.org/wiki/User:Sailko",
+  "licencia": "CC BY-SA 4.0",
+  "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "Génesis/67b_Eva.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:%22%C3%88ve_au_rocher%22_d%27Auguste_Rodin_(Mus%C3%A9e_Rodin,_Paris)_(51915676504).jpg",
+  "atribucion": true,
+  "autor": "Jean-Pierre Dalbéra",
+  "autor_url": "https://www.flickr.com/people/72746018@N00",
+  "licencia": "CC BY 2.0",
+  "licencia_url": "https://creativecommons.org/licenses/by/2.0"
+ },
  "Ilíada/01_Aquiles_y_Ayax_Jugando_a_los_Dados_Exekias_540aC.jpg": {
   "archivo": "https://commons.wikimedia.org/wiki/File%3AAchilles_and_Ajax_playing_dice%2C_Attic_black-figured_amphora%2C_signed_by_Exekias_as_both_painter_and_potter%2C_540-530_BC%2C_inv._16757_-_Museo_Gregoriano_Etrusco_-_Vatican_Museums_-_DSC01049.jpg",
   "atribucion": false,
@@ -1145,6 +1169,38 @@
  },
  "Ilíada/31_Aquiles_enloquecido_por_la_perdida_de_Patroclo_rechaza_el_co.jpg": {
   "archivo": "https://commons.wikimedia.org/wiki/File:Achilles,_frantic_for_the_loss_of_Patroclus,_rejecting_the_consolation_of_Thetis_1803_United_Kingdom_by_George_Dawe._Gift_of_the_New_Zealand_Academy_of_Fine_Arts,_1936._Te_Papa_(1936-0012-83)MA_I12.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/32_Helena_en_la_puerta_Escea.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Helene_a_la_porte_scee_-_gustave_moreau.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/33_Helena_en_las_murallas_de_Troya.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Helen_on_the_Ramparts_of_Troy_(Cat._205)_-_Gustave_Moreau.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/33b_Helena_en_las_murallas_de_Troya.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Moreau_-_H%C3%A9l%C3%A8ne_sur_les_remparts_de_Troie,_Cat._58.jpg",
+  "atribucion": false,
+  "autor": null,
+  "autor_url": null,
+  "licencia": "Dominio público",
+  "licencia_url": null
+ },
+ "Ilíada/33c_Helena_en_las_murallas_de_Troya.jpg": {
+  "archivo": "https://commons.wikimedia.org/wiki/File:Moreau_-_H%C3%A9l%C3%A8ne_sur_les_remparts_de_Troie,_Cat._135.jpg",
   "atribucion": false,
   "autor": null,
   "autor_url": null,
@@ -1658,7 +1714,7 @@
  "Lagrimas_de_Eros/42_Sabina_Popea.jpg": {
   "archivo": "https://commons.wikimedia.org/wiki/File:Scuola_di_fontainebleau,_sabina_poppaea,_1550-60_ca..JPG",
   "atribucion": true,
-  "autor": "I, Sailko",
+  "autor": "Sailko",
   "autor_url": "https://commons.wikimedia.org/wiki/User:Sailko",
   "licencia": "CC BY-SA 3.0",
   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0"

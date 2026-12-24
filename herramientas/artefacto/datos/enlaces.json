@@ -741,6 +741,27 @@
   "original": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Jean-Fran%C3%A7ois_de_Troy_-_Lot_and_his_Daughters%2C_1745.jpg",
   "w": 6000
  },
+ "Génesis/66_Adan.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Rodin_(37015843916).jpg",
+  "h": 4000,
+  "mp": 12.0,
+  "original": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Mus%C3%A9e_Rodin_%2837015843916%29.jpg",
+  "w": 3000
+ },
+ "Génesis/67_Eva.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Auguste_rodin,_eva,_modello_grande,_1881_(parigi,_museo_rodin)_02.jpg",
+  "h": 3448,
+  "mp": 5.0,
+  "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/Auguste_rodin%2C_eva%2C_modello_grande%2C_1881_%28parigi%2C_museo_rodin%29_02.jpg",
+  "w": 1464
+ },
+ "Génesis/67b_Eva.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:%22%C3%88ve_au_rocher%22_d%27Auguste_Rodin_(Mus%C3%A9e_Rodin,_Paris)_(51915676504).jpg",
+  "h": 7494,
+  "mp": 37.4,
+  "original": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%22%C3%88ve_au_rocher%22_d%27Auguste_Rodin_%28Mus%C3%A9e_Rodin%2C_Paris%29_%2851915676504%29.jpg",
+  "w": 4996
+ },
  "Ilíada/01_Aquiles_y_Ayax_Jugando_a_los_Dados_Exekias_540aC.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File%3AAchilles_and_Ajax_playing_dice%2C_Attic_black-figured_amphora%2C_signed_by_Exekias_as_both_painter_and_potter%2C_540-530_BC%2C_inv._16757_-_Museo_Gregoriano_Etrusco_-_Vatican_Museums_-_DSC01049.jpg",
   "h": 5472,
@@ -1006,6 +1027,34 @@
   "mp": 16.6,
   "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Achilles%2C_frantic_for_the_loss_of_Patroclus%2C_rejecting_the_consolation_of_Thetis_1803_United_Kingdom_by_George_Dawe._Gift_of_the_New_Zealand_Academy_of_Fine_Arts%2C_1936._Te_Papa_%281936-0012-83%29MA_I12.jpg",
   "w": 4590
+ },
+ "Ilíada/32_Helena_en_la_puerta_Escea.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Helene_a_la_porte_scee_-_gustave_moreau.jpg",
+  "h": 2916,
+  "mp": 12.3,
+  "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Helene_a_la_porte_scee_-_gustave_moreau.jpg",
+  "w": 4205
+ },
+ "Ilíada/33_Helena_en_las_murallas_de_Troya.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Helen_on_the_Ramparts_of_Troy_(Cat._205)_-_Gustave_Moreau.jpg",
+  "h": 1260,
+  "mp": 1.0,
+  "original": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Helen_on_the_Ramparts_of_Troy_%28Cat._205%29_-_Gustave_Moreau.jpg",
+  "w": 814
+ },
+ "Ilíada/33b_Helena_en_las_murallas_de_Troya.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Moreau_-_H%C3%A9l%C3%A8ne_sur_les_remparts_de_Troie,_Cat._58.jpg",
+  "h": 512,
+  "mp": 0.2,
+  "original": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Moreau_-_H%C3%A9l%C3%A8ne_sur_les_remparts_de_Troie%2C_Cat._58.jpg",
+  "w": 351
+ },
+ "Ilíada/33c_Helena_en_las_murallas_de_Troya.jpg": {
+  "commons": "https://commons.wikimedia.org/wiki/File:Moreau_-_H%C3%A9l%C3%A8ne_sur_les_remparts_de_Troie,_Cat._135.jpg",
+  "h": 512,
+  "mp": 0.1,
+  "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Moreau_-_H%C3%A9l%C3%A8ne_sur_les_remparts_de_Troie%2C_Cat._135.jpg",
+  "w": 242
  },
  "Lagrimas_de_Eros/01_Venus_del_Trasimeno.jpg": {
   "commons": "https://commons.wikimedia.org/wiki/File:Venus_of_Trasimeno_MNPE_Luigi_Pigorini.jpg",

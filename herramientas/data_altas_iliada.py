@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 # Obras dadas de alta con alta_obras.py, desde fichas redactadas con fuentes.
 # El texto con sus notas y fuentes está en herramientas/sitio/datos/obras_fuentes.json.
+null, true, false = None, True, False
 ALTAS_ILIADA = [
  {
   "files": [
@@ -67,5 +68,61 @@ ALTAS_ILIADA = [
   "analysis": "La escena es el comienzo del canto XVIII. Antíloco, «llorando lágrimas calientes», anuncia que Patroclo ha muerto; Aquiles se echa ceniza sobre la cabeza y las cautivas gritan a su alrededor. Tetis sale del mar con las nereidas y le pregunta por qué llora; él responde que no quiere vivir si Héctor no paga por Patroclo (XVIII, 65-93). Según Te Papa, Antíloco es la figura en pie de la izquierda, con yelmo con esfinge y quitón albaricoque; Tetis, joven y apenas vestida, consuela a su hijo; Aquiles, desnudo, se retuerce en el centro, y alrededor se desmayan cautivas, nereidas y, a la derecha, las tres Gracias. Mary Kisler (2010) corrigió la lectura antigua, que tomaba el desnudo por Patroclo muerto. Mark Stocker defiende que la falta de cohesión que se le reprochaba es precisamente el dolor de Aquiles.",
   "history": "Dawe lo pintó en 1803, a los 23 años. Ese año ganó con él la medalla de oro de la Royal Academy, y lo expuso en la British Institution en 1806. El título abreviado, La muerte de Patroclo, fue el origen de la confusión posterior sobre la figura central. Te Papa cree que casi con seguridad se inspiró en la traducción de Pope (1715-1720), que llama a Antíloco «el mensajero de la desgracia». El cuadro llegó a Wellington como donación de la New Zealand Academy of Fine Arts en 1936, con el número de registro 1936-0012-83. Hasta 2009 se publicó con la lectura errónea, que aún repite Art at Te Papa.",
   "bio": "George Dawe nació en Londres el 8 de febrero de 1781. Era hijo del grabador a la manera negra Philip Dawe y ahijado de George Morland. A los catorce años ya publicaba grabados, y en 1796 entró en las escuelas de la Royal Academy. Dejó el grabado por la pintura de historia, fue asociado de la Academia en 1809 y académico en 1814. En 1819 el zar Alejandro I lo llamó a San Petersburgo para retratar a los oficiales de la guerra contra Napoleón. En nueve años pintó cerca de cuatrocientos retratos, que se reunieron en una galería del Palacio de Invierno. Murió en Kentish Town el 15 de octubre de 1829 y está enterrado en la cripta de San Pablo, junto a Fuseli."
+ },
+ {
+  "files": [
+   "32_Helena_en_la_puerta_Escea.jpg"
+  ],
+  "views": [
+   "Helena en la puerta Escea — Gustave Moreau (c. 1888), Musée Gustave Moreau, París"
+  ],
+  "title": "Helena en la puerta Escea",
+  "artist": "Gustave Moreau (c. 1888)",
+  "meta": "Óleo sobre lienzo | 72 × 100 cm | Musée Gustave Moreau, París (Cat. 42)",
+  "wikiUrl": "https://es.wikipedia.org/wiki/Gustave_Moreau",
+  "snippet": "Una figura sin rostro ante una muralla blanca, humo y manchas de sangre. Helena llega a la puerta de Troya del canto III, pintada casi hasta la abstracción.",
+  "analysis": "La base de los museos de Francia la describe como un «esbozo casi abstracto» sobre el tema de Helena. Reconoce en ella a una mujer coronada, la muralla y la puerta de Troya, sangre y humo, y da como fuente la Ilíada. El museo cuenta estos lienzos entre las variantes sorprendentes, cercanas a la abstracción, con que Moreau volvió al tema hasta su muerte. El lugar es el del canto III: avisada por Iris, Helena sale llorando y llega a las puertas Esceas, donde Príamo y los ancianos miran la llanura desde la torre (III, 139-160). Los ancianos se dicen en voz baja que no es reprensible sufrir tanto tiempo por una mujer cuyo rostro se parece al de las diosas. Moreau se aparta del poema en un punto: allí Helena llega durante una tregua, con los ejércitos sentados y las lanzas clavadas en el suelo. En un dibujo preparatorio anotó otra idea: Helena pasa por la muralla entre guerreros muertos, y unas troyanas velan los cuerpos.",
+  "history": "La ficha oficial la fecha hacia 1888 y la relaciona con otra pintura del mismo tema, expuesta en el Salón de 1880. Ese Salón, al que llevó Helena y Galatea, fue el último en el que participó Moreau. El estudio a lápiz para este lienzo, de 8 × 13,2 cm, es el dibujo Des. 131 del museo. El cuadro se quedó con el pintor y llegó al Estado con su legado: adquisición de 1898, entrada material en 1902. En 2020 el museo dio una conferencia delante de la obra, colgada en la segunda planta.",
+  "bio": "Gustave Moreau nació en París el 6 de abril de 1826, hijo del arquitecto Louis Moreau. Se preparó con el pintor neoclásico François-Édouard Picot y dejó la Escuela de Bellas Artes en 1849, tras su segundo fracaso en el Premio de Roma. Entre 1857 y 1859 volvió a Italia, donde copió a Miguel Ángel, Veronés, Rafael y Correggio y descubrió a Carpaccio. Desde 1892 enseñó en la Escuela de Bellas Artes, con Rouault, Matisse y Marquet entre sus alumnos. En 1895 hizo transformar la casa familiar de la rue de La Rochefoucauld para que fuera museo después de su muerte. Murió el 18 de abril de 1898.",
+  "referencias": [
+   {
+    "libro": "iliada",
+    "donde": "Canto III, 139-160 (Helena llega a las puertas Esceas y los ancianos la ven venir)",
+    "cita": {
+     "es": "No es reprensible que los troyanos y los aqueos, de hermosas grebas, sufran prolijos males por una mujer como ésta, cuyo rostro tanto se parece al de las diosas inmortales.",
+     "autor": "Ilíada III, 156-158 · trad. de Luis Segalá y Estalella"
+    }
+   }
+  ]
+ },
+ {
+  "files": [
+   "33_Helena_en_las_murallas_de_Troya.jpg",
+   "33b_Helena_en_las_murallas_de_Troya.jpg",
+   "33c_Helena_en_las_murallas_de_Troya.jpg"
+  ],
+  "views": [
+   "Helena en las murallas de Troya — Gustave Moreau (último cuarto del s. XIX), Musée Gustave Moreau, París (Cat. 205)",
+   "Otra versión: Helena en las murallas de Troya — Gustave Moreau (último cuarto del s. XIX), Musée Gustave Moreau, París (Cat. 58)",
+   "Otra versión: Helena en las murallas de Troya — Gustave Moreau (segunda mitad del s. XIX), Musée Gustave Moreau, París (Cat. 135)"
+  ],
+  "title": "Helena en las murallas de Troya",
+  "artist": "Gustave Moreau (c. 1876-1898)",
+  "meta": "Óleo sobre lienzo | 95 × 50 cm | Musée Gustave Moreau, París (Cat. 205)",
+  "wikiUrl": "https://es.wikipedia.org/wiki/Gustave_Moreau",
+  "snippet": "Coronada y rígida como un ídolo, Helena domina al atardecer una muralla sembrada de muertos. Moreau convirtió el paseo por la torre del canto III en una obsesión que repitió durante años.",
+  "analysis": "Helena aparece coronada en la fortificación de Troya, al crepúsculo y con cadáveres, según la ficha oficial, que da como fuente la Ilíada. El pasaje es el del canto III: Helena acude a la torre de las puertas Esceas y desde allí le nombra a Príamo los jefes aqueos. En el poema es una mujer que llora y desearía haber muerto antes de seguir a Paris. Los muertos los pone Moreau, porque Homero sitúa la escena en una tregua. Huysmans describió así la versión que vio en el Salón de 1880: de pie, recta, con una gran flor en la mano y montones de cadáveres con flechas a sus pies, «semejante a una divinidad maléfica». El museo habla de una Helena que pasea su hastío por la muralla mientras los cadáveres se amontonan a sus pies. Conserva otras versiones al óleo con el mismo título, como la Cat. 58, de 100 × 61 cm, y la Cat. 135, de 63 × 30 cm.",
+  "history": "La ficha oficial la data en el último cuarto del siglo XIX y la relaciona con la pintura del mismo tema del Salón de 1880, que es otro cuadro. Aquel lienzo, el más célebre, se vendió en 1885 al coleccionista Jules Beer y desapareció en el mercado del arte en 1913; hoy solo se conoce por fotografías. Moreau siguió repitiendo y variando la figura hasta su muerte. Esta versión está firmada abajo a la izquierda. Procede de la colección del propio artista y llegó al Estado con su legado: adquisición de 1898, entrada material en 1902.",
+  "bio": "Gustave Moreau nació en París en 1826 y murió en la misma ciudad en 1898. Dejó la Escuela de Bellas Artes en 1849 y se hizo amigo de Théodore Chassériau, cuya influencia fue capital para él. Volvió al Salón en 1864 con Edipo y la esfinge. En 1869 la crítica lo trató con dureza y no expuso de nuevo hasta 1876, el año de Salomé bailando y La aparición. Fue elegido miembro de la Academia de Bellas Artes en 1888. Su casa y taller de la rue de La Rochefoucauld son hoy el museo que lleva su nombre.",
+  "referencias": [
+   {
+    "libro": "iliada",
+    "donde": "Canto III, 161-242 (desde la torre, Helena le nombra a Príamo los jefes aqueos)",
+    "cita": {
+     "es": "No es reprensible que los troyanos y los aqueos, de hermosas grebas, sufran prolijos males por una mujer como ésta, cuyo rostro tanto se parece al de las diosas inmortales.",
+     "autor": "Ilíada III, 156-158 · trad. de Luis Segalá y Estalella"
+    }
+   }
+  ]
  }
 ]

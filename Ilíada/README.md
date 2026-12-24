@@ -4,7 +4,7 @@ Cerámica ática, escultura helenística, arqueología de Micenas y Troya, y la 
 
 ---
 
-## 🏛️ Galería de la Colección (31 obras)
+## 🏛️ Galería de la Colección (33 obras)
 
 | N° | Obra | Autoría / Procedencia | Ubicación | Wikipedia | Archivo |
 |---|---|---|---|---|---|
@@ -39,6 +39,8 @@ Cerámica ática, escultura helenística, arqueología de Micenas y Troya, y la 
 | 29 | **El sarcófago de Aquiles de Tiro** | Anónimo, taller ático (c. 175-200 d.C.) | Museo Nacional de Beirut, Beirut (Rogge, ASR IX 1.1, cat. 7) | [Wikipedia](https://es.wikipedia.org/wiki/Museo_Nacional_de_Beirut) | [`29_El_sarcofago_de_Aquiles_de_Tiro.jpg`](./29_El_sarcofago_de_Aquiles_de_Tiro.jpg) |
 | 30 | **Héctor reprocha a Paris su retirada del combate** | Angelica Kauffman (c. 1770-1779) | Museo Nacional de Arte Occidental, Tokio (P.2015-0003) | [Wikipedia](https://es.wikipedia.org/wiki/Angelica_Kauffmann) | [`30_Hector_reprocha_a_Paris_su_retirada_del_combate.jpg`](./30_Hector_reprocha_a_Paris_su_retirada_del_combate.jpg) |
 | 31 | **Aquiles, enloquecido por la pérdida de Patroclo, rechaza el consuelo de Tetis** | George Dawe (1803) | Museum of New Zealand Te Papa Tongarewa, Wellington (1936-0012-83) | [Wikipedia](https://es.wikipedia.org/wiki/George_Dawe) | [`31_Aquiles_enloquecido_por_la_perdida_de_Patroclo_rechaza_el_co.jpg`](./31_Aquiles_enloquecido_por_la_perdida_de_Patroclo_rechaza_el_co.jpg) |
+| 32 | **Helena en la puerta Escea** | Gustave Moreau (c. 1888) | Musée Gustave Moreau, París (Cat. 42) | [Wikipedia](https://es.wikipedia.org/wiki/Gustave_Moreau) | [`32_Helena_en_la_puerta_Escea.jpg`](./32_Helena_en_la_puerta_Escea.jpg) |
+| 33 | **Helena en las murallas de Troya** | Gustave Moreau (c. 1876-1898) | Musée Gustave Moreau, París (Cat. 205) | [Wikipedia](https://es.wikipedia.org/wiki/Gustave_Moreau) | [`33_Helena_en_las_murallas_de_Troya.jpg`](./33_Helena_en_las_murallas_de_Troya.jpg) |
 
 ---
 
@@ -835,5 +837,61 @@ Dawe lo pintó en 1803, a los 23 años. Ese año ganó con él la medalla de oro
 #### Autoría y Procedencia
 
 George Dawe nació en Londres el 8 de febrero de 1781. Era hijo del grabador a la manera negra Philip Dawe y ahijado de George Morland. A los catorce años ya publicaba grabados, y en 1796 entró en las escuelas de la Royal Academy. Dejó el grabado por la pintura de historia, fue asociado de la Academia en 1809 y académico en 1814. En 1819 el zar Alejandro I lo llamó a San Petersburgo para retratar a los oficiales de la guerra contra Napoleón. En nueve años pintó cerca de cuatrocientos retratos, que se reunieron en una galería del Palacio de Invierno. Murió en Kentish Town el 15 de octubre de 1829 y está enterrado en la cripta de San Pablo, junto a Fuseli.
+
+---
+
+### 32. Helena en la puerta Escea — Gustave Moreau (c. 1888)
+
+![Helena en la puerta Escea](./32_Helena_en_la_puerta_Escea.jpg)
+*Helena en la puerta Escea — Gustave Moreau (c. 1888), Musée Gustave Moreau, París*
+
+#### Ficha Técnica
+
+- Óleo sobre lienzo
+- 72 × 100 cm
+- Musée Gustave Moreau, París (Cat. 42)
+
+#### Lo que hace que destaque
+
+La base de los museos de Francia la describe como un «esbozo casi abstracto» sobre el tema de Helena. Reconoce en ella a una mujer coronada, la muralla y la puerta de Troya, sangre y humo, y da como fuente la Ilíada. El museo cuenta estos lienzos entre las variantes sorprendentes, cercanas a la abstracción, con que Moreau volvió al tema hasta su muerte. El lugar es el del canto III: avisada por Iris, Helena sale llorando y llega a las puertas Esceas, donde Príamo y los ancianos miran la llanura desde la torre (III, 139-160). Los ancianos se dicen en voz baja que no es reprensible sufrir tanto tiempo por una mujer cuyo rostro se parece al de las diosas. Moreau se aparta del poema en un punto: allí Helena llega durante una tregua, con los ejércitos sentados y las lanzas clavadas en el suelo. En un dibujo preparatorio anotó otra idea: Helena pasa por la muralla entre guerreros muertos, y unas troyanas velan los cuerpos.
+
+#### Contexto Histórico y Arqueológico
+
+La ficha oficial la fecha hacia 1888 y la relaciona con otra pintura del mismo tema, expuesta en el Salón de 1880. Ese Salón, al que llevó Helena y Galatea, fue el último en el que participó Moreau. El estudio a lápiz para este lienzo, de 8 × 13,2 cm, es el dibujo Des. 131 del museo. El cuadro se quedó con el pintor y llegó al Estado con su legado: adquisición de 1898, entrada material en 1902. En 2020 el museo dio una conferencia delante de la obra, colgada en la segunda planta.
+
+#### Autoría y Procedencia
+
+Gustave Moreau nació en París el 6 de abril de 1826, hijo del arquitecto Louis Moreau. Se preparó con el pintor neoclásico François-Édouard Picot y dejó la Escuela de Bellas Artes en 1849, tras su segundo fracaso en el Premio de Roma. Entre 1857 y 1859 volvió a Italia, donde copió a Miguel Ángel, Veronés, Rafael y Correggio y descubrió a Carpaccio. Desde 1892 enseñó en la Escuela de Bellas Artes, con Rouault, Matisse y Marquet entre sus alumnos. En 1895 hizo transformar la casa familiar de la rue de La Rochefoucauld para que fuera museo después de su muerte. Murió el 18 de abril de 1898.
+
+---
+
+### 33. Helena en las murallas de Troya — Gustave Moreau (c. 1876-1898)
+
+![Helena en las murallas de Troya](./33_Helena_en_las_murallas_de_Troya.jpg)
+*Helena en las murallas de Troya — Gustave Moreau (último cuarto del s. XIX), Musée Gustave Moreau, París (Cat. 205)*
+
+![Helena en las murallas de Troya](./33b_Helena_en_las_murallas_de_Troya.jpg)
+*Otra versión: Helena en las murallas de Troya — Gustave Moreau (último cuarto del s. XIX), Musée Gustave Moreau, París (Cat. 58)*
+
+![Helena en las murallas de Troya](./33c_Helena_en_las_murallas_de_Troya.jpg)
+*Otra versión: Helena en las murallas de Troya — Gustave Moreau (segunda mitad del s. XIX), Musée Gustave Moreau, París (Cat. 135)*
+
+#### Ficha Técnica
+
+- Óleo sobre lienzo
+- 95 × 50 cm
+- Musée Gustave Moreau, París (Cat. 205)
+
+#### Lo que hace que destaque
+
+Helena aparece coronada en la fortificación de Troya, al crepúsculo y con cadáveres, según la ficha oficial, que da como fuente la Ilíada. El pasaje es el del canto III: Helena acude a la torre de las puertas Esceas y desde allí le nombra a Príamo los jefes aqueos. En el poema es una mujer que llora y desearía haber muerto antes de seguir a Paris. Los muertos los pone Moreau, porque Homero sitúa la escena en una tregua. Huysmans describió así la versión que vio en el Salón de 1880: de pie, recta, con una gran flor en la mano y montones de cadáveres con flechas a sus pies, «semejante a una divinidad maléfica». El museo habla de una Helena que pasea su hastío por la muralla mientras los cadáveres se amontonan a sus pies. Conserva otras versiones al óleo con el mismo título, como la Cat. 58, de 100 × 61 cm, y la Cat. 135, de 63 × 30 cm.
+
+#### Contexto Histórico y Arqueológico
+
+La ficha oficial la data en el último cuarto del siglo XIX y la relaciona con la pintura del mismo tema del Salón de 1880, que es otro cuadro. Aquel lienzo, el más célebre, se vendió en 1885 al coleccionista Jules Beer y desapareció en el mercado del arte en 1913; hoy solo se conoce por fotografías. Moreau siguió repitiendo y variando la figura hasta su muerte. Esta versión está firmada abajo a la izquierda. Procede de la colección del propio artista y llegó al Estado con su legado: adquisición de 1898, entrada material en 1902.
+
+#### Autoría y Procedencia
+
+Gustave Moreau nació en París en 1826 y murió en la misma ciudad en 1898. Dejó la Escuela de Bellas Artes en 1849 y se hizo amigo de Théodore Chassériau, cuya influencia fue capital para él. Volvió al Salón en 1864 con Edipo y la esfinge. En 1869 la crítica lo trató con dureza y no expuso de nuevo hasta 1876, el año de Salomé bailando y La aparición. Fue elegido miembro de la Academia de Bellas Artes en 1888. Su casa y taller de la rue de La Rochefoucauld son hoy el museo que lleva su nombre.
 
 ---

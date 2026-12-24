@@ -238,6 +238,12 @@ Dos detalles que no son arbitrarios:
   una tablilla apaisada a un Cranach de 7374 × 10954; recortar a `cover` dejaba de algunas obras
   poco más que una franja.
 
+Debajo, «Todas las obras» **no sigue la baraja**: va por fecha de alta, las más nuevas primero. La
+fecha (`alta`) la pone `inject.py` desde `herramientas/fechas_alta.py`, que la saca del historial de
+git —el primer commit cuyo `index.html` trae la obra— y la guarda en
+`artefacto/datos/fechas_alta.json`; una obra nueva recibe el momento de su primer `inject.py`. No se
+escribe a mano. `verificar.js` comprueba el orden.
+
 El bucle solo corre con la portada a la vista: en otra pestaña no tiene sentido gastar fotogramas
 ni adelantar obras que nadie ve.
 
