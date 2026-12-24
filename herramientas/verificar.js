@@ -90,6 +90,13 @@ const EXCEPCIONES = {
     'catálogo razonado oficial de Dorothea Tanning Foundation',
   './Lagrimas_de_Eros/122_Mi_tumba.jpg':
     'óleo de Clovis Trouille',
+  './Génesis/93_El_sacrificio_de_Isaac_en_un_sello_sasanida.jpg': 'la del catálogo oficial, la mayor hallada',
+  './Génesis/93b_El_sacrificio_de_Isaac_en_un_sello_sasanida.jpg': 'la del catálogo oficial, la mayor hallada',
+  './Ilíada/58_Aquiles_arrastra_el_cuerpo_de_Hector.jpg': 'la del catálogo oficial, la mayor hallada',
+  './Génesis/97_La_paloma_vuelve_al_arca_Salterio_de_san_Luis.jpg': 'la del catálogo oficial, la mayor hallada',
+  './Gilgamesh/13_La_derrota_de_un_gigante_Humbaba.jpg': 'la del catálogo oficial, la mayor hallada',
+  './Gilgamesh/14_El_heroe_con_el_toro_y_el_hombre_toro_con_el_leon.jpg': 'la del catálogo oficial, la mayor hallada',
+  './Génesis/109_Agar_e_Ismael.jpg': 'la del catálogo oficial, la mayor hallada',
 };
 /* Las mismas excepciones, por el archivo de Commons: en los libros dados de alta con
    alta_obras.py el número del archivo local se asigna al darlos de alta y puede cambiar. */
@@ -111,6 +118,14 @@ const EXCEPCIONES_COMMONS = {
   'Helen on the Ramparts of Troy (Cat. 205) - Gustave Moreau.jpg': 'la mayor en Commons de este lienzo; la de la base Joconde tiene 512 px',
   'Moreau - Hélène sur les remparts de Troie, Cat. 58.jpg': 'la reproducción del museo (Joconde), la única; segunda vista',
   'Moreau - Hélène sur les remparts de Troie, Cat. 135.jpg': 'la reproducción del museo (Joconde), la única; segunda vista',
+  'Jahn(1873)-Griechische Bilderchroniken-pl III-Verona tabula Iliaca.jpg': 'la mayor hallada en Commons; segunda vista',
+  'Homilies of Gregory the Theologian gr. 510, f 362.jpg': 'la mayor hallada en Commons',
+  'Biblia Sancti Petri Rodensis-V1-f6r.jpg': 'la mayor hallada en Commons',
+  'The-Exodus-from-Egypt-Hileq-and-Bileq-Haggadah-artist-and-scribe-Abraham-ben-R-Moses.png': 'la mayor hallada en Commons',
+  'Gustave Moreau Eve, 1881.jpg': 'la mayor hallada en Commons',
+  'Expulsion of Adam and Eve (Alexandre Cabanel).jpg': 'la mayor hallada en Commons',
+  'EMILE BERNARD ADAM ET EVE 1888 Musée d\'Orsay.jpg': 'la mayor hallada en Commons',
+  'Paul Grandhomme - Hélène, 1893, OAO 192.jpg': 'la mayor hallada en Commons',
 };
 const nombreCommons = rel => ENL[rel] ? decodeURIComponent(ENL[rel].original.split('/').pop()).replace(/_/g, ' ') : null;
 let small = 0;

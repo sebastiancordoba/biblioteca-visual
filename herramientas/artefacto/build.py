@@ -66,7 +66,7 @@ for libro in [l["id"] for l, ents in _REG if ents]:
     for grp in groups:
         for v in grp:
             c=CRED.get(v["src"][2:])
-            if c: v["cred"]={"a":c["autor"],"au":c["autor_url"],"l":c["licencia"],"lu":c["licencia_url"],"f":c["archivo"]}
+            if c: v["cred"]={"a":c["autor"],"au":c["autor_url"],"l":c["licencia"],"lu":c["licencia_url"],"f":c["archivo"],**({"i":c["institucion"]} if c.get("institucion") else {})}
     lbg,fing=leer("groups",libro)
     doc=doc[:lbg]+json.dumps(groups,ensure_ascii=False,indent=2).replace("\n","\n    ")+doc[fing:]
 

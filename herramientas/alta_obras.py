@@ -13,9 +13,13 @@ donde el sitio las sirve. Cada ficha llega con sus textos citados ([n]) y sus fu
      herramientas/sitio/datos/obras_fuentes.json (el texto con sus notas y sus fuentes).
 Si una ficha no pasa, no se escribe nada de ese archivo de entrada.
 
+Una imagen que no está en Commons va en «archivos» como {"oficial": ruta local, "credito", "pagina",
+"licencia"}: se copia a la carpeta del libro (el sitio la sirve como archivo propio) y su crédito
+queda en datos/imagenes_oficiales.json, de donde lo toma creditos.py.
+
 Uso: python3 herramientas/alta_obras.py fichas_exodo.json [fichas_….json …]
 """
-import io, json, os, re, sys, unicodedata
+import io, json, os, re, shutil, sys, unicodedata
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RAIZ, "herramientas"))
@@ -24,6 +28,7 @@ from incorporar_fuentes import numeros
 from libros import POR_ID, todos
 
 TSV = os.path.join(RAIZ, "herramientas", "altas.tsv")
+OFICIALES = os.path.join(RAIZ, "herramientas", "artefacto", "datos", "imagenes_oficiales.json")
 FUENTES = os.path.join(RAIZ, "herramientas", "sitio", "datos", "obras_fuentes.json")
 CAMPOS = ("analysis", "history", "bio")
 
@@ -42,11 +47,15 @@ def problemas(o):
     if o.get("libro") not in POR_ID: p.append(f"libro desconocido {o.get('libro')!r}")
     for c in ("title", "artist", "meta", "snippet"):
         if not (o.get(c) or "").strip(): p.append(f"falta «{c}»")
-    if not re.search(r"\([^)]*\d{3,4}[^)]*\)", o.get("artist") or ""):
-        p.append(f"el autor no lleva la fecha en cifras entre paréntesis: {o.get('artist')!r}")
+    if not re.search(r"\([^)]*(?:\d{3,4}|\bs\. [IVX]+)[^)]*\)", o.get("artist") or ""):
+        p.append(f"el autor no lleva la fecha entre paréntesis: {o.get('artist')!r}")
     arch, vis = o.get("archivos") or [], o.get("views") or []
     if not arch or len(arch) != len(vis): p.append("«archivos» y «views» no emparejan")
-    if any(not a.startswith("File:") for a in arch): p.append("un archivo no empieza por «File:»")
+    for a in arch:
+        if isinstance(a, dict):
+            if not os.path.exists(a.get("oficial") or ""): p.append(f"no existe la imagen {a.get('oficial')!r}")
+            if not a.get("credito") or not a.get("pagina"): p.append("imagen oficial sin crédito o sin página")
+        elif not a.startswith("File:"): p.append("un archivo no empieza por «File:»")
     fs = o.get("fuentes") or []
     nums = {f.get("n") for f in fs}
     citados = set()
@@ -89,6 +98,7 @@ def main(entradas):
         print(f"\n{len(errores)} fichas con problemas: no se escribe nada."); return 1
 
     fuentes = json.load(io.open(FUENTES, encoding="utf-8"))
+    oficiales = json.load(io.open(OFICIALES, encoding="utf-8")) if os.path.exists(OFICIALES) else {}
     tsv = io.open(TSV, "a", encoding="utf-8")
     porlibro = {}
     contador = {}
@@ -100,7 +110,11 @@ def main(entradas):
         carpeta = POR_ID[lb]["carpeta"]
         files = [nombre_archivo(num, "" if i == 0 else chr(97 + i), o["title"]) for i in range(len(o["archivos"]))]
         for fn, arch in zip(files, o["archivos"]):
-            tsv.write(f"{carpeta}/{fn}\t{arch}\n")
+            if isinstance(arch, dict):
+                shutil.copyfile(arch["oficial"], os.path.join(RAIZ, carpeta, fn))
+                oficiales[f"{carpeta}/{fn}"] = {k: arch[k] for k in ("credito", "pagina", "licencia", "institucion") if arch.get(k)}
+            else:
+                tsv.write(f"{carpeta}/{fn}\t{arch}\n")
         limpia = lambda t: re.sub(r"\s*\[\d+(?:\s*[,–-]\s*\d+)*\]", "", t).strip()
         porlibro.setdefault(lb, []).append({
             "files": files, "views": o["views"], "title": o["title"], "artist": o["artist"],
@@ -113,6 +127,7 @@ def main(entradas):
                                   "retirado": [], "notas": o.get("notas", "")}
         print(f"  + {lb}:{num}  {o['title'][:60]}")
     tsv.close()
+    json.dump(oficiales, io.open(OFICIALES, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     json.dump(fuentes, io.open(FUENTES, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
 
     for lb, obras in porlibro.items():

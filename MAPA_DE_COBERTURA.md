@@ -239,3 +239,126 @@ fichas sin imagen, por derechos de autor vigentes o porque no hay reproducción 
 **✗** = hueco confirmado que **no se puede llenar desde Wikimedia Commons**: la obra existe pero
 solo hay reproducciones por debajo de 1 MP. Hay que acudir a la web del museo (ENSBA, RMN, Tate,
 Watts Gallery, Museos Vaticanos). Anotarlo aquí evita volver a buscar lo mismo en Commons.
+
+## Altas del 24 de diciembre de 2026: museos de París
+
+Obras de vínculo directo halladas en la Biblioteca Nacional de Francia, el Petit Palais, Orsay, el Musée Moreau y el Musée Rodin.
+
+### Génesis
+
+| N.º | Pasaje | Obra | Colección |
+|---|---|---|---|
+| 68 | Génesis 4, 8 | Louis-Ernest Barrias, *Los primeros funerales* | Petit Palais, París (PPS7) |
+| 69 | Génesis 4, 8 | Alexandre Falguière, *Caín y Abel* | Petit Palais, París (PPS808) |
+| 70 | Génesis 2, 21-22 | Paul Dubois, *Eva naciente* | Petit Palais, París (PPS946) |
+| 71 | Génesis 3, 1-6 | Jules Dalou, *Eva* | Petit Palais, París (SDUT1925) |
+| 72 | Génesis 3, 6-7 | Jean-Baptiste Carpeaux, *Eva después de la falta* | Petit Palais, París (PPS1563) |
+| 73 | Génesis 3, 1-6 | Jean-Joseph Dumons, *Adán y Eva en el Paraíso* | Petit Palais, París (PPP2513) |
+| 74 | Génesis 1, 1 – 2, 3 | Anónimo, escuela de Rusia central, *La Creación del mundo* | Petit Palais, París (PPP4936) |
+| 75 | Génesis 18, 1-15 | Anónimo, escuela griega, *La hospitalidad y el sacrificio de Abraham* | Petit Palais, París (PPP4886) |
+| 76 | Génesis 4, 8 | Odilon Redon, *Eva descubre el cuerpo de Abel* | Petit Palais, París (PPD2017) |
+| 77 | Génesis 22, 9-12 | Rembrandt van Rijn, *El sacrificio de Abraham* | Petit Palais, París (GDUT7687) |
+| 78 | Génesis 3, 1-6 | Rembrandt van Rijn, *Adán y Eva* | Petit Palais, París (GDUT7683) |
+| 79 | Génesis 2, 21-22 | Lucas van Leyden, *Historia de la Creación y de la Caída* | Petit Palais, París (GDUT5734, 5735, 5737 a 5740) |
+| 80 | Génesis 3, 23-24 | Taller de los Patanazzi, Urbino, *Adán y Eva expulsados del Paraíso* | Petit Palais, París (PPO2046) |
+| 81 | Génesis 7, 17-23 | Dirk Vellert, *El Diluvio* | Petit Palais, París (GDUT8746) |
+| 82 | Génesis 7, 7-9 | Giovanni Benedetto Castiglione, *La entrada en el arca de Noé* | Petit Palais, París (GDUT1620) |
+| 83 | Génesis 6, 13-22 | Marcantonio Raimondi, según Rafael, *Dios se aparece a Noé* | Petit Palais, París (GDUT6036) |
+| 84 | Génesis 3, 1-6 | Marcantonio Raimondi, según Rafael, *Adán y Eva* | Petit Palais, París (GDUT6034) |
+| 85 | Génesis 4, 8 | Alberto Durero, *Caín mata a Abel* | Petit Palais, París (GDUT4046) |
+| 86 | Génesis 21, 14 | Gerbrand van den Eeckhout, *Abraham despide a Agar e Ismael* | Petit Palais, París (DDUT993) |
+| 87 | Génesis 39, 7-12 | Maestro de María Magdalena y taller de Giorgio Andreoli, *José y la mujer de Putifar* | Petit Palais, París (ODUT1111) |
+| 88 | Génesis 18, 1-15 | Rembrandt van Rijn, *Abraham recibe a los tres ángeles* | Petit Palais, París (GDUT7684) |
+| 89 | Génesis 22, 7-8 | Rembrandt van Rijn, *Abraham e Isaac* | Petit Palais, París (GDUT7686) |
+| 90 | Génesis 3, 6 | Anónimo, Italia meridional, *Adán y Eva, o Atenea y Poseidón* | Biblioteca Nacional de Francia, París (Camée.27) |
+| 91 | Génesis 7, 7-9 | Jean de Court, *Historia de Noé* | Biblioteca Nacional de Francia, París (inv.55.424b) |
+| 92 | Génesis 28, 12 | Anónimo, Alemania, *Vaso de coco con la historia de Jacob* | Biblioteca Nacional de Francia, París (inv.55.500) |
+| 93 | Génesis 22, 10-13 | Anónimo, Imperio sasánida, *El sacrificio de Isaac en un sello sasánida* | Biblioteca Nacional de Francia, París (inv.58.1330) |
+| 94 | Génesis 3, 6 | Anónimo, Francia, *La Ley y la Gracia: Adán y Eva bajo el árbol seco* | Biblioteca Nacional de Francia, París (Camée.402) |
+| 95 | Génesis 7, 21-23 | Anónimo, *El Diluvio (Pentateuco de Ashburnham)* | Biblioteca Nacional de Francia, París (NAL 2334, f. 9r) |
+| 96 | Génesis 3, 6-8 | Anónimo, San Martín de Tours, *Historia de Adán y Eva (Biblia de Vivien)* | Biblioteca Nacional de Francia, París (Latin 1, f. 10v) |
+| 97 | Génesis 8, 8-11 | Maestro de Noah, París, *La paloma vuelve al arca (Salterio de san Luis)* | Biblioteca Nacional de Francia, París (Latin 10525, f. 3v) |
+| 98 | Génesis 1, 3-4 | Anónimo, Nápoles, *La separación de la luz y las tinieblas (Biblia moralizada de Nápoles)* | Biblioteca Nacional de Francia, París (Français 9561, f. 2v) |
+| 99 | Génesis 28, 11-12 | Anónimo, Constantinopla, *El sueño de Jacob y la lucha con el ángel (Homilías de Gregorio Nacianceno)* | Biblioteca Nacional de Francia, París (Grec 510, f. 174v) |
+| 100 | Génesis 1, 1-2 | Anónimo, Cataluña, *La Creación, Adán y Eva, Caín y Abel (Biblia de Roda)* | Biblioteca Nacional de Francia, París (Latin 6 (1), f. 6r) |
+| 101 | Génesis 2, 8-25 | Gustave Moreau, *La vida de la humanidad* | Musée Gustave Moreau, París (Cat. 216) |
+| 102 | Génesis 3, 1-6 | Gustave Moreau, *Eva* | Musée Gustave Moreau, París (Cat. 758) |
+| 103 | Génesis 3, 6-13 | Eugène Delaplanche, *Eva después del pecado* | Musée d'Orsay, París (RF 196) |
+| 104 | Génesis 4, 8 | Vincent Feugère des Forts, *La muerte de Abel* | Musée d'Orsay, París (RF 210) |
+| 105 | Génesis 3, 8-19 | Alexandre Cabanel, *El paraíso perdido* | Musée d'Orsay, París (RF MO P 2017 1) |
+| 106 | Génesis 3, 23-24 | Franz von Stuck, *La expulsión del Paraíso* | Musée d'Orsay, París (RF 2012 7) |
+| 107 | Génesis 4, 8 | Camille-Félix Bellanger, *Abel* | Musée d'Orsay, París (RF 142) |
+| 108 | Génesis 4, 8-10 | Henri Vidal, *Caín después de matar a su hermano Abel* | Jardín de las Tullerías, París (RF 3463) |
+| 109 | Génesis 21, 14-19 | Jean-Charles Cazin, *Agar e Ismael* | Musée des Beaux-Arts, Tours (D 1938-2-1; RF 279) |
+| 110 | Génesis 21, 15-16 | François Sicard, *Agar e Ismael* | Musée des Beaux-Arts, Lyon (RF 1194; LUX 361) |
+| 111 | Génesis 37, 28 - 39, 1 | Just Becquet, *José en Egipto* | Musée d'Orsay, París (RF 3885; LUX 341) |
+| 112 | Génesis 3, 6-8 | Émile Bernard, *Adán y Eva* | Musée d'Art moderne et contemporain, Estrasburgo (RF 1977 43) |
+| 113 | Génesis 3, 1-6 | Eugène Delaplanche, *Eva antes del pecado* | Musée d'Orsay, París (RF 3963) |
+| 114 | Génesis 3, 13-24 | Ernest Dagonet, *Eva* | Musée des Beaux-Arts et d'Archéologie, Châlons-en-Champagne (RF 1079) |
+| 115 | Génesis 2, 21-25 | Auguste Rodin, *Adán y Eva dormidos* | Musée Rodin, París (S.1059) |
+| 116 | Génesis 2, 7 y 2, 21-22 | Auguste Rodin, *La mano de Dios o La creación* | Musée Rodin, París (S.988) |
+
+### Éxodo
+
+| N.º | Pasaje | Obra | Colección |
+|---|---|---|---|
+| 14 | Éxodo 3, 1-6 | Charles Le Brun y Henri Testelin; Louis Ovis de la Tour, Manufactura de los Gobelinos, *La zarza ardiente* | Petit Palais, París (PPO3530) |
+| 15 | Éxodo 16, 13-18 | Taller de los Fontana, Urbino, *La recogida del maná* | Petit Palais, París (PPO2443) |
+| 16 | Éxodo 14, 26-28 | Anónimo, Constantinopla, *El paso del mar Rojo (Salterio de París)* | Biblioteca Nacional de Francia, París (Grec 139, f. 419v) |
+| 17 | Éxodo 14, 5-10 | Abraham ben Moshe Landau, *La salida de Egipto (Hagadá de Hileq y Bileq)* | Biblioteca Nacional de Francia, París (Hébreu 1333, ff. 17v-18r) |
+| 18 | Éxodo 1, 1-5 | Matthias Spagnolo, copista, *Jacob y los suyos llegan a Egipto (Hagadá de Creta)* | Biblioteca Nacional de Francia, París (Hébreu 1388, ff. 7v-8r) |
+| 19 | Éxodo 5, 1-3 | Anónimo, Mesopotamia o Siria, *Moisés y Aarón ante el faraón (Biblia siríaca de París)* | Biblioteca Nacional de Francia, París (Syriaque 341, f. 8r) |
+| 20 | Éxodo 2, 5-6 | Maurice Denis, *Moisés salvado de las aguas* | Musée d'Orsay, París (RF 1982 60) |
+
+### Ilíada
+
+| N.º | Pasaje | Obra | Colección |
+|---|---|---|---|
+| 34 | Canto XXIV, 468-512 | Théobald Chartran, *Príamo pide a Aquiles el cuerpo de Héctor* | Petit Palais, París (PPP4985) |
+| 35 | Canto XXIV, 440-512 | Anónimo, taller de Tarento, *Esciphos con Príamo ante Aquiles* | Petit Palais, París (ADUT289) |
+| 36 | Canto XXIV, 719-745 | Jacques-Louis David, *El dolor de Andrómaca* | Petit Palais, París (PPD1801) |
+| 37 | Canto XVIII, 35-147 | Jan van Orley y Augustin Coppens, taller Van der Borcht, *Aquiles consolado por Tetis* | Petit Palais, París (PPO3533) |
+| 38 | Canto XIX, 1-39 | Jan van Orley y Augustin Coppens, taller Van der Borcht, *Aquiles armado por Tetis* | Petit Palais, París (PPO03749) |
+| 39 | Canto I, 430-474 | Jan van Orley y Augustin Coppens, taller Van der Borcht, *Ulises devuelve a Criseida a su padre* | Petit Palais, París (PPO3534) |
+| 40 | Ciclo troyano, fuera del poema | Hans Rottenhammer, *El juicio de Paris* | Petit Palais, París (PDUT964) |
+| 41 | Ciclo troyano, fuera del poema | Taller de Giorgio Andreoli, Gubbio, *Plato con el juicio de Paris* | Petit Palais, París (ODUT1091) |
+| 42 | Ciclo troyano, fuera del poema | Marcantonio Raimondi, según Rafael, *El juicio de Paris, según Rafael* | Petit Palais, París (GDUT6129) |
+| 43 | Canto XXIV, 468-676 | Lucas Vorsterman II, según Rubens, *Aquiles y Príamo, según Rubens* | Petit Palais, París (GDUT8288) |
+| 44 | Cantos XVIII, 614-617, y XIX, 1-13 | Joseph-Théodore Richomme, según François Gérard, *Tetis lleva las armas de Aquiles, según Gérard* | Petit Palais, París (GDUT8076) |
+| 45 | Ciclo troyano medieval, fuera del poema; el duelo por Héctor corresponde al canto XXIV, 719-745 | Jacques Milet, impreso por Jean Driart para Antoine Vérard, *La destrucción de Troya la Grande* | Petit Palais, París (LDUT397) |
+| 46 | Canto XXII, 395-411 | Anónimo, taller romano, *Jarras de Berthouville con la guerra de Troya* | Biblioteca Nacional de Francia, París (inv.56.4 e inv.56.5) |
+| 47 | Canto I, 345-348 | Anónimo, arte romano tardío, *El Escudo de Escipión: Aquiles y Briseida* | Biblioteca Nacional de Francia, París (inv.56.344) |
+| 48 | Canto I, 12-32 | Teodoro, *Tabla ilíaca de Verona I* | Biblioteca Nacional de Francia, París (inv.57.61(A)) |
+| 49 | Canto XXII, 395-404 | Anónimo, taller romano, *Tabla ilíaca de Verona II* | Biblioteca Nacional de Francia, París (inv.57.61(B)) |
+| 50 | Canto XXIV, 477-506 | Anónimo, arte romano, *Tabla ilíaca con el rescate de Héctor* | Biblioteca Nacional de Francia, París (inv.57.61(C)) |
+| 51 | Canto XVIII, 314-355 | Teodoro, *Tabla ilíaca con la forja de las armas de Aquiles* | Biblioteca Nacional de Francia, París (Froehner.VIII.148) |
+| 52 | Canto XXIII, 161-257 | Anónimo, arte romano, *Tabla ilíaca con los funerales de Patroclo* | Biblioteca Nacional de Francia, París (Froehner.VIII.146) |
+| 53 | Canto IX, 186-191 | Pánfilo, *Aquiles tocando la lira* | Biblioteca Nacional de Francia, París (inv.58.1815) |
+| 54 | Sin pasaje exacto: partida de Aquiles y Patroclo, anterior al poema; cf. Canto XVIII, 54-60 | Epígenes, alfarero, y Pintor de Eretria, *Aquiles y Patroclo parten a la guerra* | Biblioteca Nacional de Francia, París (De Ridder.851) |
+| 55 | Canto IX, 185-306 | Grupo del Pintor de Atenea, *Embajada de Ulises ante Aquiles* | Biblioteca Nacional de Francia, París (De Ridder.265) |
+| 56 | Canto XXII, 306-330 | Anónimo ático, clase de Altenburg, *Combate de Aquiles y Héctor* | Biblioteca Nacional de Francia, París (De Ridder.458) |
+| 57 | Canto IX, 182-306 | Anónimo, taller itálico de N. Vividus, *La embajada a Aquiles, en una lámpara romana* | Biblioteca Nacional de Francia, París (reg.F.8368) |
+| 58 | Canto XXII, 395-404 | Anónimo, taller romano, *Aquiles arrastra el cuerpo de Héctor* | Biblioteca Nacional de Francia, París (inv.58.1815A) |
+| 59 | Canto XVIII, 468-617 | Anónimo, taller itálico, *Hefesto con las armas de Aquiles* | Biblioteca Nacional de Francia, París (Chandon.58) |
+| 60 | Canto XVIII, 15-35 | Anónimo, taller etrusco, *El dolor de Aquiles* | Biblioteca Nacional de Francia, París (Chandon.74) |
+| 61 | Canto XXIV, 440-512 | Anónimo, taller romano, *Príamo, Aquiles y Hermes* | Biblioteca Nacional de Francia, París (Luynes.112) |
+| 62 | Canto X, 314-464 | Anónimo, taller romano, *Dolón con la piel de lobo* | Biblioteca Nacional de Francia, París (Pauvert.102) |
+| 63 | Canto XIX, 1-23 | Anónimo, taller etrusco, *Tetis arma a Aquiles, en un espejo etrusco* | Biblioteca Nacional de Francia, París (bronze.1334) |
+| 64 | Canto V, 431-444 | Anónimo, grabador neoclásico de Roma, *Apolo rechaza a Diomedes* | Biblioteca Nacional de Francia, París (reg.H.2801) |
+| 65 | Canto I, 318-348 | Gustave Moreau, *La partida de Briseida (copia de un fresco de Pompeya)* | Musée Gustave Moreau, París (Cat. 1) |
+| 66 | Canto XVI, 666-683 | Henri-Léopold Lévy, *Sarpedón* | Musée d'Orsay, París (RF 1984 117) |
+| 67 | Canto III, 139-145 | Paul Grandhomme y Alfred Garnier, *Helena, según Gustave Moreau* | Musée d'Orsay, París (OAO 192) |
+
+### Gilgamesh
+
+| N.º | Pasaje | Obra | Colección |
+|---|---|---|---|
+| 13 | Tablilla V | Anónimo, taller sirio, *La derrota de un gigante, ¿Humbaba?* | Biblioteca Nacional de Francia, París (Seyrig.1980.292.130) |
+| 14 | Sin pasaje concreto: la identificación del héroe y del hombre-toro con Gilgamesh y Enkidu es antigua y hoy está abandonada | Anónimo, taller mesopotámico, *El héroe con el toro y el hombre-toro con el león* | Biblioteca Nacional de Francia, París (Delaporte.28) |
+
+### Enuma Elish
+
+| N.º | Pasaje | Obra | Colección |
+|---|---|---|---|
+| 10 | Sin escena del poema: el kudurru lleva los símbolos de Marduk y de otros dioses. Tablilla IV, 13-14 | Anónimo, taller babilónico, *El Caillou Michaux, un kudurru de Babilonia* | Biblioteca Nacional de Francia, París (Chabouillet.702) |
+| 11 | Sin escena del poema: es una oración a su protagonista. Tablilla VII | Anónimo, taller casita de Babilonia, *Sello con una oración a Marduk* | Biblioteca Nacional de Francia, París (Delaporte.297) |

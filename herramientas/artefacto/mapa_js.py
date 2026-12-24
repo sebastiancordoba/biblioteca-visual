@@ -581,6 +581,32 @@ JS = r"""
                               altoMarco()  * 0.46 / Math.max(maxY, 1), 2.6);
         if (isFinite(cabe) && cabe > 0) sitio.forEach(p => { p.x *= cabe; p.y *= cabe; });
 
+        /* Con muchos museos (París pasó de ocho) algún par queda demasiado cerca. Antes que
+           renunciar a la geografía se empujan solo los que chocan, lo justo, sin salirse del
+           marco ni montarse en el punto de la ciudad: cada uno sigue por su rumbo. */
+        const minD = (sepPx + 1) / fm;
+        const topeX = Math.max(minD, (anchoMarco() * 0.46 - bordeX) / fm);
+        const topeY = Math.max(minD, (altoMarco()  * 0.46 - bordeY) / fm);
+        for (let v = 0, choca = true; choca && v < 400; v++) {
+          choca = false;
+          for (let i = 0; i < n; i++)
+            for (let j = i + 1; j < n; j++) {
+              const a = sitio[i], b = sitio[j];
+              let ux = b.x - a.x, uy = b.y - a.y, d = Math.hypot(ux, uy);
+              if (d >= minD) continue;
+              choca = true;
+              if (d < 0.01) { ux = -a.y || 1; uy = a.x; d = Math.hypot(ux, uy); }
+              const e = Math.max(0.2, (minD - d) / 2);
+              a.x -= ux / d * e; a.y -= uy / d * e; b.x += ux / d * e; b.y += uy / d * e;
+            }
+          if (choca) sitio.forEach(p => {
+            const m = Math.hypot(p.x, p.y) || 1;
+            if (m < minD) { p.x *= minD / m; p.y *= minD / m; }
+            p.x = Math.max(-topeX, Math.min(topeX, p.x));
+            p.y = Math.max(-topeY, Math.min(topeY, p.y));
+          });
+        }
+
         /* Con todos los rumbos distintos esto separa bien; si dos museos coinciden en
            dirección y en rango quedarían pegados, y entonces el círculo es preferible. */
         let juntos = 0;

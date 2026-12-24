@@ -124,6 +124,13 @@ original. Commons solo sirve miniaturas en anchos estándar (1280, 1920, 3840…
 los TIFF se sirven convertidos a JPEG (`lossy-page1-…`), y los originales de más de 150 MP se abren en
 el visor a 3840 px porque pesan cientos de megas.
 
+**Imágenes que no están en Commons**: en `archivos` del lote se puede poner, en vez de un título de Commons,
+`{"oficial": ruta, "credito", "pagina", "licencia", "institucion"}`. `alta_obras.py` copia la foto a la carpeta del
+libro y guarda el crédito en `artefacto/datos/imagenes_oficiales.json`, de donde lo toma `creditos.py`. La foto se
+sirve desde `img/` de `gh-pages`, así que antes de construir en un clon nuevo hay que traer esa carpeta. Las fotos de
+la BnF con la marca «© BnF» se dejan como están y la ficha lo dice. Orden: `alta_obras.py`, `enlaces.py`,
+`creditos.py`, `artefacto/mapa.py`, `inject.py`; si aparece un museo nuevo, se da de alta en `mapa.py`.
+
 ## Regla no negociable: máxima calidad de imagen
 
 **Siempre la mejor resolución disponible.** Es el principio rector de la colección: el visor llega a
